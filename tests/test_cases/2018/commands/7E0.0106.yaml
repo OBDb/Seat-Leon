@@ -7,8 +7,8 @@ test_cases:
     SHRTFT1: 0.78125
   response: '7E8 03 41 06 81 '
 - expected_values:
-    SHRTFT1: -7.8125
-  response: '7E803410676'
+    SHRTFT1: -8.59375
+  response: '7E803410675'
 - expected_values:
     SHRTFT1: 11.71875
   response: 7E80341068F
