@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_FLI_INPUT: 93.72549
   response: 7E80462F42FEF
+- expected_values:
+    LEON_FLI_INPUT: 100
+  response: 7E80462F42FFF
