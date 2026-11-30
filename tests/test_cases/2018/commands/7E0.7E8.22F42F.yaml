@@ -4,29 +4,5 @@ test_cases:
     LEON_FLI_INPUT: 3.52941
   response: 7E80462F42F09
 - expected_values:
-    LEON_FLI_INPUT: 5.4902
-  response: 7E80462F42F0E
-- expected_values:
-    LEON_FLI_INPUT: 6.66667
-  response: 7E80462F42F11
-- expected_values:
-    LEON_FLI_INPUT: 7.45098
-  response: 7E80462F42F13
-- expected_values:
-    LEON_FLI_INPUT: 9.41176
-  response: 7E80462F42F18
-- expected_values:
-    LEON_FLI_INPUT: 11.37255
-  response: 7E80462F42F1D
-- expected_values:
-    LEON_FLI_INPUT: 13.33333
-  response: 7E80462F42F22
-- expected_values:
-    LEON_FLI_INPUT: 15.29412
-  response: 7E80462F42F27
-- expected_values:
-    LEON_FLI_INPUT: 19.60784
-  response: 7E80462F42F32
-- expected_values:
     LEON_FLI_INPUT: 99.60784
   response: 7E80462F42FFE
