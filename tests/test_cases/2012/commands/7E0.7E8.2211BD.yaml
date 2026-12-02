@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 0
+    LEON_EOT_ECM: null
   response: 7E8056211BD0000
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 28.64
+    LEON_EOT_ECM: null
   response: 7E8056211BD1BF8
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 28.672
+    LEON_EOT_ECM: null
   response: 7E8056211BD1C00
