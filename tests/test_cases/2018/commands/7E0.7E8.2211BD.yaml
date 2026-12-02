@@ -1,20 +1,20 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.4
+    LEON_EOT_ECM: 86.9
   response: 7E8056211BD0E10
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.44
+    LEON_EOT_ECM: 87.9
   response: 7E8056211BD0E1A
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.456
+    LEON_EOT_ECM: 88.3
   response: 7E8056211BD0E1E
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.496
+    LEON_EOT_ECM: 89.3
   response: 7E8056211BD0E28
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.504
+    LEON_EOT_ECM: 89.5
   response: 7E8056211BD0E2A
 - expected_values:
-    LEON_PQ35_OIL_LVL_CRIT: 14.536
+    LEON_EOT_ECM: 90.3
   response: 7E8056211BD0E32
