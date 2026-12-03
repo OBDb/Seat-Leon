@@ -1,26 +1,14 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
-    LEON_RUNTM: 225
-  response: 7E80562F41F00E1
+    LEON_RUNTM: 25
+  response: 7E80562F41F0019
 - expected_values:
-    LEON_RUNTM: 729
-  response: 7E80562F41F02D9
+    LEON_RUNTM: 254
+  response: 7E80562F41F00FE
 - expected_values:
-    LEON_RUNTM: 988
-  response: 7E80562F41F03DC
+    LEON_RUNTM: 5121
+  response: 7E80562F41F1401
 - expected_values:
-    LEON_RUNTM: 1110
-  response: 7E80562F41F0456
-- expected_values:
-    LEON_RUNTM: 1162
-  response: 7E80562F41F048A
-- expected_values:
-    LEON_RUNTM: 1218
-  response: 7E80562F41F04C2
-- expected_values:
-    LEON_RUNTM: 1619
-  response: 7E80562F41F0653
-- expected_values:
-    LEON_RUNTM: 1730
-  response: 7E80562F41F06C2
+    LEON_RUNTM: 6420
+  response: 7E80562F41F1914

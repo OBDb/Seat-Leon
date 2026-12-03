@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22028D
+test_cases:
+- expected_values:
+    LEON_ENG_CTRL_MODULE_T: 25
+  response: 7E80562028D00FA
+- expected_values:
+    LEON_ENG_CTRL_MODULE_T: 51
+  response: 7E80562028D01FE
+- expected_values:
+    LEON_ENG_CTRL_MODULE_T: 52
+  response: 7E80562028D0208

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222062
+test_cases:
+- expected_values:
+    LEON_APP_POS2: 0.361
+  response: '7E8056220620169'
+- expected_values:
+    LEON_APP_POS2: 0.767
+  response: 7E80562206202FF
+- expected_values:
+    LEON_APP_POS2: 1.025
+  response: '7E8056220620401'
+- expected_values:
+    LEON_APP_POS2: 1.982
+  response: 7E80562206207BE
