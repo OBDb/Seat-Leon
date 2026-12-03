@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22206E
+test_cases:
+- expected_values:
+    LEON_CRANK_SPD_RPM: 0
+  response: 7E80562206E0000
+- expected_values:
+    LEON_CRANK_SPD_RPM: 765
+  response: 7E80562206E02FD
+- expected_values:
+    LEON_CRANK_SPD_RPM: 766
+  response: 7E80562206E02FE

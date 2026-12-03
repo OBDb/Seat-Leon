@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    LEON_TCO_1_SYS: 91
+  response: 7E8046211CD83
+- expected_values:
+    LEON_TCO_1_SYS: 92
+  response: 7E8046211CD84
+- expected_values:
+    LEON_TCO_1_SYS: 93
+  response: 7E8046211CD85
+- expected_values:
+    LEON_TCO_1_SYS: 96
+  response: 7E8046211CD88

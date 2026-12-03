@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2229D4
+test_cases:
+- expected_values:
+    LEON_ENG_TRQ_REQ_1: 20.4
+  response: 7E8056229D400CC
+- expected_values:
+    LEON_ENG_TRQ_REQ_1: 26.1
+  response: 7E8056229D40105
+- expected_values:
+    LEON_ENG_TRQ_REQ_1: 27.9
+  response: 7E8056229D40117
+- expected_values:
+    LEON_ENG_TRQ_REQ_1: 30.6
+  response: 7E8056229D40132

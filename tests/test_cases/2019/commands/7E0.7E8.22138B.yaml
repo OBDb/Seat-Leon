@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22138B
+test_cases:
+- expected_values:
+    LEON_IGA_IGC_1: -2.647
+  response: 7E80462138B58
+- expected_values:
+    LEON_IGA_IGC_1: -0.77325
+  response: 7E80462138B5D
+- expected_values:
+    LEON_IGA_IGC_1: 3.72375
+  response: 7E80462138B69

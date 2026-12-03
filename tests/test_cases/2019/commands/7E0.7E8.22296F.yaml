@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22296F
+test_cases:
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 203.1
+  response: 7E80562296F07EF
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 216.8
+  response: 7E80562296F0878
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 235.2
+  response: 7E80562296F0930
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 297.4
+  response: 7E80562296F0B9E
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 308.8
+  response: 7E80562296F0C10
+- expected_values:
+    LEON_EXH_GAS_T_BEFORE: 309.9
+  response: 7E80562296F0C1B

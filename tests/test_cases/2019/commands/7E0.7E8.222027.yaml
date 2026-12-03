@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.222027
+test_cases:
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 99.9
+  response: 7E80562202703E7
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 102.8
+  response: '7E8056220270404'
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 105.6
+  response: '7E8056220270420'
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 136.3
+  response: '7E8056220270553'
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 139.8
+  response: '7E8056220270576'
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 141.4
+  response: '7E8056220270586'
+- expected_values:
+    LEON_FUEL_HIGH_P_ACT: 146.6
+  response: 7E80562202705BA

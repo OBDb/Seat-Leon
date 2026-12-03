@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222930
+test_cases:
+- expected_values:
+    LEON_CAM_ADJ_INT_BANK_1: 11.18
+  response: 7E805622930045E
+- expected_values:
+    LEON_CAM_ADJ_INT_BANK_1: 12.11
+  response: 7E80562293004BB
+- expected_values:
+    LEON_CAM_ADJ_INT_BANK_1: 12.19
+  response: 7E80562293004C3
+- expected_values:
+    LEON_CAM_ADJ_INT_BANK_1: 38.23
+  response: 7E8056229300EEF

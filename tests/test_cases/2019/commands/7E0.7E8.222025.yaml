@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222025
+test_cases:
+- expected_values:
+    LEON_FUEL_LOW_P_ACT: 5.005
+  response: 7E805622025138D
+- expected_values:
+    LEON_FUEL_LOW_P_ACT: 5.374
+  response: 7E80562202514FE
+- expected_values:
+    LEON_FUEL_LOW_P_ACT: 7.006
+  response: 7E8056220251B5E
+- expected_values:
+    LEON_FUEL_LOW_P_ACT: 7.011
+  response: 7E8056220251B63
+- expected_values:
+    LEON_FUEL_LOW_P_ACT: 7.014
+  response: 7E8056220251B66

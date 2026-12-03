@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22394F
+test_cases:
+- expected_values:
+    LEON_MAF_OVER_THROTTLE: 0
+  response: 7E80562394F0000
+- expected_values:
+    LEON_MAF_OVER_THROTTLE: 8
+  response: 7E80562394F0008
+- expected_values:
+    LEON_MAF_OVER_THROTTLE: 9
+  response: 7E80562394F0009

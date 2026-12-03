@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22209B
+test_cases:
+- expected_values:
+    LEON_TQ_REQ_SUM_AUXILIARY: 0
+  response: 7E80562209B0000
+- expected_values:
+    LEON_TQ_REQ_SUM_AUXILIARY: 9.1
+  response: 7E80562209B005B
+- expected_values:
+    LEON_TQ_REQ_SUM_AUXILIARY: 9.6
+  response: 7E80562209B0060
+- expected_values:
+    LEON_TQ_REQ_SUM_AUXILIARY: 13.4
+  response: 7E80562209B0086

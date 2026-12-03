@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222032
+test_cases:
+- expected_values:
+    LEON_MEAN_ENG_AIR_MASS: 0
+  response: '7E8056220320000'
+- expected_values:
+    LEON_MEAN_ENG_AIR_MASS: 10
+  response: 7E805622032000A
+- expected_values:
+    LEON_MEAN_ENG_AIR_MASS: 11
+  response: 7E805622032000B

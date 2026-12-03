@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.223EAB
+test_cases:
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_V_POS: 3.67681
+  response: 7E805623EAB5E20
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_V_POS: 3.69634
+  response: 7E805623EAB5EA0

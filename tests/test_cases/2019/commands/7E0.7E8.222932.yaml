@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222932
+test_cases:
+- expected_values:
+    LEON_FUEL_LOW_P_SPEC: 5
+  response: '7E8056229321388'
+- expected_values:
+    LEON_FUEL_LOW_P_SPEC: 5.3
+  response: 7E80562293214B4
+- expected_values:
+    LEON_FUEL_LOW_P_SPEC: 5.334
+  response: 7E80562293214D6

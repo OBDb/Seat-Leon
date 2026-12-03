@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222050
+test_cases:
+- expected_values:
+    LEON_GEN_LOAD_SIG: 0.03
+  response: '7E8056220500003'
+- expected_values:
+    LEON_GEN_LOAD_SIG: 51.63
+  response: 7E805622050142B
+- expected_values:
+    LEON_GEN_LOAD_SIG: 54.85
+  response: 7E805622050156D

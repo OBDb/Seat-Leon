@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22209C
+test_cases:
+- expected_values:
+    LEON_ENG_DRAG_TQ: 15.2
+  response: 7E80562209C0098
+- expected_values:
+    LEON_ENG_DRAG_TQ: 15.3
+  response: 7E80562209C0099
+- expected_values:
+    LEON_ENG_DRAG_TQ: 16
+  response: 7E80562209C00A0
+- expected_values:
+    LEON_ENG_DRAG_TQ: 16.4
+  response: 7E80562209C00A4

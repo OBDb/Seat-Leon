@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222004
+test_cases:
+- expected_values:
+    LEON_IGN_ANG_CURRENT_CYL_ACT: 2.25
+  response: 7E80562200400E1
+- expected_values:
+    LEON_IGN_ANG_CURRENT_CYL_ACT: 3.75
+  response: '7E8056220040177'
+- expected_values:
+    LEON_IGN_ANG_CURRENT_CYL_ACT: -1.5
+  response: 7E805622004FF6A
+- expected_values:
+    LEON_IGN_ANG_CURRENT_CYL_ACT: -1.12
+  response: 7E805622004FF90

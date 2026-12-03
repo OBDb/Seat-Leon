@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22295A
+test_cases:
+- expected_values:
+    LEON_ODO_7E0_7E0: 77860
+  response: 7E80662295A013024

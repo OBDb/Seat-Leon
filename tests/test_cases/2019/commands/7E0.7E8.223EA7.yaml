@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.223EA7
+test_cases:
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_POS_ACT: 0.27
+  response: 7E805623EA7001B
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_POS_ACT: 0.62
+  response: 7E805623EA7003E
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_POS_ACT: 0.76
+  response: 7E805623EA7004C
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_POS_ACT: 1.06
+  response: 7E805623EA7006A

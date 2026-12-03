@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.224056
+test_cases:
+- expected_values:
+    LEON_IDLE_SPD_SPEC_RPM: 760
+  response: 7E80562405602F8
+- expected_values:
+    LEON_IDLE_SPD_SPEC_RPM: 1000
+  response: 7E80562405603E8

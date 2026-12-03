@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.223997
+test_cases:
+- expected_values:
+    LEON_MIXTURE_ADPT_FACTOR_IDLE: -4.64
+  response: 7E805623997FE30
+- expected_values:
+    LEON_MIXTURE_ADPT_FACTOR_IDLE: -1.53
+  response: 7E805623997FF67
+- expected_values:
+    LEON_MIXTURE_ADPT_FACTOR_IDLE: -1.36
+  response: 7E805623997FF78
+- expected_values:
+    LEON_MIXTURE_ADPT_FACTOR_IDLE: -1.26
+  response: 7E805623997FF82

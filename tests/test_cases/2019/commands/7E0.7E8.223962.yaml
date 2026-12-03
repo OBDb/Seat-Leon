@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.223962
+test_cases:
+- expected_values:
+    LEON_KNOCK_SENS_CYL_3: 0.413
+  response: 7E805623962019D
+- expected_values:
+    LEON_KNOCK_SENS_CYL_3: 0.446
+  response: 7E80562396201BE
+- expected_values:
+    LEON_KNOCK_SENS_CYL_3: 0.865
+  response: '7E8056239620361'
+- expected_values:
+    LEON_KNOCK_SENS_CYL_3: 0.896
+  response: '7E8056239620380'

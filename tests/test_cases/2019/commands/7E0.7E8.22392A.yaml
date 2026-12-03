@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22392A
+test_cases:
+- expected_values:
+    LEON_T_SENS_ENG_T: 90.7
+  response: 7E80562392A038B
+- expected_values:
+    LEON_T_SENS_ENG_T: 93
+  response: 7E80562392A03A2
+- expected_values:
+    LEON_T_SENS_ENG_T: 93.7
+  response: 7E80562392A03A9
+- expected_values:
+    LEON_T_SENS_ENG_T: 96
+  response: 7E80562392A03C0
+- expected_values:
+    LEON_T_SENS_ENG_T: 96.7
+  response: 7E80562392A03C7

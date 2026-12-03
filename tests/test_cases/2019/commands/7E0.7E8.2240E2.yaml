@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2240E2
+test_cases:
+- expected_values:
+    LEON_T_SENS_ENG_T_TGT: 99
+  response: 7E8056240E203DE
+- expected_values:
+    LEON_T_SENS_ENG_T_TGT: 99.8
+  response: 7E8056240E203E6

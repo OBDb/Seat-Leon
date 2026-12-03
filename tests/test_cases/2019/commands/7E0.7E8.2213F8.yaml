@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2213F8
+test_cases:
+- expected_values:
+    LEON_NL_PRE_2: 0.18852
+  response: 7E8056213F809A7
+- expected_values:
+    LEON_NL_PRE_2: 0.22079
+  response: 7E8056213F80B4E
+- expected_values:
+    LEON_NL_PRE_2: 0.24002
+  response: 7E8056213F80C4A
+- expected_values:
+    LEON_NL_PRE_2: 0.25215
+  response: 7E8056213F80CE9

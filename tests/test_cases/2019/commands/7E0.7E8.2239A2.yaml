@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2239A2
+test_cases:
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 0.29297
+  response: 7E8056239A20018
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 0.32959
+  response: 7E8056239A2001B
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 0.75683
+  response: 7E8056239A2003E
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 0.92773
+  response: 7E8056239A2004C
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 1.28174
+  response: 7E8056239A20069

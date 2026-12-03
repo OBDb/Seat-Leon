@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22293B
+test_cases:
+- expected_values:
+    LEON_FUEL_HIGH_P_SPEC: 100.1
+  response: 7E80562293B03E9
+- expected_values:
+    LEON_FUEL_HIGH_P_SPEC: 100.4
+  response: 7E80562293B03EC
+- expected_values:
+    LEON_FUEL_HIGH_P_SPEC: 101.1
+  response: 7E80562293B03F3
+- expected_values:
+    LEON_FUEL_HIGH_P_SPEC: 105.9
+  response: 7E80562293B0423
