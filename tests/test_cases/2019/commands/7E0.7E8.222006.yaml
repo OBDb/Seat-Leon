@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222006
+test_cases:
+- expected_values:
+    LEON_PQ35_OIL_FILL_LEVEL: 4.8
+  response: '7E8056220060050'
+- expected_values:
+    LEON_PQ35_OIL_FILL_LEVEL: 4.86
+  response: '7E8056220060051'
+- expected_values:
+    LEON_PQ35_OIL_FILL_LEVEL: 4.92
+  response: '7E8056220060052'
+- expected_values:
+    LEON_PQ35_OIL_FILL_LEVEL: 5.52
+  response: 7E805622006005C
+- expected_values:
+    LEON_PQ35_OIL_FILL_LEVEL: 5.58
+  response: 7E805622006005D

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22294A
+test_cases:
+- expected_values:
+    LEON_DYNAMIC_AVG_IGN_ANG: 0.75
+  response: 7E80562294A004B
+- expected_values:
+    LEON_DYNAMIC_AVG_IGN_ANG: 3.75
+  response: 7E80562294A0177
+- expected_values:
+    LEON_DYNAMIC_AVG_IGN_ANG: -3.37
+  response: 7E80562294AFEAF

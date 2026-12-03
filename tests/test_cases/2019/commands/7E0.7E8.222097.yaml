@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222097
+test_cases:
+- expected_values:
+    LEON_MEAN_INJ_QTY: 8
+  response: '7E8056220970008'
+- expected_values:
+    LEON_MEAN_INJ_QTY: 30
+  response: 7E805622097001E
+- expected_values:
+    LEON_MEAN_INJ_QTY: 31
+  response: 7E805622097001F

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221184
+test_cases:
+- expected_values:
+    LEON_PSN_EDGE_REL_AD_CAM_1: -2.6875
+  response: 7E805621184FFD5
+- expected_values:
+    LEON_PSN_EDGE_REL_AD_CAM_1: -2.625
+  response: 7E805621184FFD6

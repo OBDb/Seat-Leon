@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2220BB
+test_cases:
+- expected_values:
+    LEON_FUEL_HIGH_P_CTRL_DEV: 0
+  response: 7E8056220BB0000
+- expected_values:
+    LEON_FUEL_HIGH_P_CTRL_DEV: -39.5
+  response: 7E8056220BBFE75
+- expected_values:
+    LEON_FUEL_HIGH_P_CTRL_DEV: -37.3
+  response: 7E8056220BBFE8B
+- expected_values:
+    LEON_FUEL_HIGH_P_CTRL_DEV: -30.2
+  response: 7E8056220BBFED2
+- expected_values:
+    LEON_FUEL_HIGH_P_CTRL_DEV: -7.1
+  response: 7E8056220BBFFB9

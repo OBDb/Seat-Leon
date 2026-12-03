@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22117E
+test_cases:
+- expected_values:
+    LEON_MQB_DQ250_GEAR_SELECTOR_SYNCHRONOUS_POS_G6: 53.82
+  response: 7E90562117E0615

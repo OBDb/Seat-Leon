@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222029
+test_cases:
+- expected_values:
+    LEON_PQ35_CHARGE_AIR_P_SPECIFIED: 80.4
+  response: 7E80562202903ED
+- expected_values:
+    LEON_PQ35_CHARGE_AIR_P_SPECIFIED: 80.48
+  response: 7E80562202903EE

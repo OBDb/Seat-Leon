@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213CD
+test_cases:
+- expected_values:
+    LEON_MAF_RATE: 0
+  response: 7E8056213CD0000
+- expected_values:
+    LEON_MAF_RATE: 8.34375
+  response: 7E8056213CD010B
+- expected_values:
+    LEON_MAF_RATE: 8.75
+  response: 7E8056213CD0118

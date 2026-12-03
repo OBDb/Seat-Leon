@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222935
+test_cases:
+- expected_values:
+    LEON_ECT_ENG_START: 69
+  response: 7E80562293502B2
+- expected_values:
+    LEON_ECT_ENG_START: 90.7
+  response: 7E805622935038B

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2240E4
+test_cases:
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.847
+  response: 7E8056240E4034F
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.869
+  response: 7E8056240E40365
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.883
+  response: 7E8056240E40373
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.928
+  response: 7E8056240E403A0
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.941
+  response: 7E8056240E403AD
+- expected_values:
+    LEON_T_SENS_ENG_T_V: 0.956
+  response: 7E8056240E403BC

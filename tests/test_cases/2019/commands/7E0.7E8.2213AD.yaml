@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2213AD
+test_cases:
+- expected_values:
+    LEON_TI_1_MPI_1: 0
+  response: 7E8056213AD0000
+- expected_values:
+    LEON_TI_1_MPI_1: 3.988
+  response: 7E8056213AD03E5

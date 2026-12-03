@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     LEON_CLR_DIST: 5286
   response: 7E80562F43114A6
+- expected_values:
+    LEON_CLR_DIST: 13212
+  response: 7E80562F431339C

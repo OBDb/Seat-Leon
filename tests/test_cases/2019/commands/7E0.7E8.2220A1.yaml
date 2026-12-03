@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2220A1
+test_cases:
+- expected_values:
+    LEON_PQ35_CALCULATED_OIL_T: 100
+  response: 7E8056220A103E8
+- expected_values:
+    LEON_PQ35_CALCULATED_OIL_T: 102
+  response: 7E8056220A103FC

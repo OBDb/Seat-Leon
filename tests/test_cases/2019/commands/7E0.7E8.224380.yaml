@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.224380
+test_cases:
+- expected_values:
+    LEON_ENG_TRQ_REQ_2: 3.2
+  response: '7E8056243800020'
+- expected_values:
+    LEON_ENG_TRQ_REQ_2: 4
+  response: '7E8056243800028'
+- expected_values:
+    LEON_ENG_TRQ_REQ_2: 14
+  response: 7E805624380008C
