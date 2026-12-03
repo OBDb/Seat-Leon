@@ -4,5 +4,14 @@ test_cases:
     LEON_MQB_TCM_ODO_2: 112985.1
   response: '7E9 07 62 38 87 7B 3D 11 00 '
 - expected_values:
+    LEON_MQB_TCM_ODO_2: 62054.4
+  response: '7E90762388700780900'
+- expected_values:
+    LEON_MQB_TCM_ODO_2: 63258.1
+  response: 7E90762388705A70900
+- expected_values:
     LEON_MQB_TCM_ODO_2: 112984.2
   response: 7E907623887723D1100
+- expected_values:
+    LEON_MQB_TCM_ODO_2: 61772.7
+  response: 7E907623887FF6C0900
