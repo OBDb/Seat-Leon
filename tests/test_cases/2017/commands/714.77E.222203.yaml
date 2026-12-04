@@ -10,5 +10,5 @@ test_cases:
     LEON_ODO: 155903
   response: 77E066222030260FF
 - expected_values:
-    LEON_ODO: 178018
-  response: 77E0662220302B762
+    LEON_ODO: 178184
+  response: 77E0662220302B808
