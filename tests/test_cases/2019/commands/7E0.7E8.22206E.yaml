@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_CRANK_SPD_RPM: 766
   response: 7E80562206E02FE
+- expected_values:
+    LEON_CRANK_SPD_RPM: 1626
+  response: 7E80562206E065A

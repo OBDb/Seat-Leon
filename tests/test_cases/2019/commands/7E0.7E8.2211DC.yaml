@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211DC
 test_cases:
 - expected_values:
+    LEON_MAP_RAW: 66.5625
+  response: 7E8056211DC0354
+- expected_values:
     LEON_MAP_RAW: 249.375
   response: 7E8056211DC0C78
 - expected_values:

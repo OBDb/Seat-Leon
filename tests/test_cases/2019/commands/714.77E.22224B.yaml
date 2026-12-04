@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_OIL_WEAR: 104
   response: 77E0562224B0068
+- expected_values:
+    LEON_OIL_WEAR: 234
+  response: 77E0562224B00EA

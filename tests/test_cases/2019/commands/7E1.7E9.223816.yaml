@@ -4,5 +4,8 @@ test_cases:
     LEON_MQB_TCM_I_GEAR_DQ200: 1
   response: '7E90462381603'
 - expected_values:
+    LEON_MQB_TCM_I_GEAR_DQ200: 2
+  response: '7E90462381604'
+- expected_values:
     LEON_MQB_TCM_I_GEAR_DQ200: 3
   response: '7E90462381605'

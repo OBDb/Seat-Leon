@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211AB
 test_cases:
 - expected_values:
+    LEON_INT_MODEL_AIR_MASS: 0
+  response: 7E8056211AB0000
+- expected_values:
     LEON_INT_MODEL_AIR_MASS: 11.8
   response: 7E8056211AB0076
 - expected_values:

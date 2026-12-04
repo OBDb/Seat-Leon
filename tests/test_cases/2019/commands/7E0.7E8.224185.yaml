@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_TIM_DEV_CURRENT_EXH_1: 0.06
   response: '7E8056241850006'
+- expected_values:
+    LEON_TIM_DEV_CURRENT_EXH_1: -3.25
+  response: 7E805624185FEBB

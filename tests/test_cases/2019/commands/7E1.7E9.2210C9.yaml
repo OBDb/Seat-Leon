@@ -1,6 +1,9 @@
 command_id: 7E1.7E9.2210C9
 test_cases:
 - expected_values:
+    LEON_PQ35_CLUTCH_1_SUCCESSFUL_ADAPTS_COUNTER: 2757
+  response: 7E9056210C9C50A
+- expected_values:
     LEON_PQ35_CLUTCH_1_SUCCESSFUL_ADAPTS_COUNTER: 2528
   response: 7E9056210C9E009
 - expected_values:

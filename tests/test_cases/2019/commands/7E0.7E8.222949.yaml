@@ -7,5 +7,8 @@ test_cases:
     LEON_AVG_IGN_TIM_ANG: 16.5
   response: '7E8056229490672'
 - expected_values:
+    LEON_AVG_IGN_TIM_ANG: 19.12
+  response: '7E8056229490778'
+- expected_values:
     LEON_AVG_IGN_TIM_ANG: 22.12
   response: 7E80562294908A4

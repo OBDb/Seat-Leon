@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_MIXTURE_ADPT_FACTOR: 3.08
   response: '7E8056239960134'
+- expected_values:
+    LEON_MIXTURE_ADPT_FACTOR: 3.25
+  response: '7E8056239960145'

@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22441D
 test_cases:
 - expected_values:
+    LEON_ENG_T_MANAGEMENT_ACTUATOR_AFTER: 3957
+  response: 7E80562441D0F75
+- expected_values:
     LEON_ENG_T_MANAGEMENT_ACTUATOR_AFTER: 19770
   response: 7E80562441D4D3A

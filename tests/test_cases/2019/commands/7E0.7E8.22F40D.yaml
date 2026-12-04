@@ -16,6 +16,9 @@ test_cases:
     LEON_VSS: 27
   response: 7E80462F40D1B
 - expected_values:
+    LEON_VSS: 29
+  response: 7E80462F40D1D
+- expected_values:
     LEON_VSS: 42
   response: 7E80462F40D2A
 - expected_values:

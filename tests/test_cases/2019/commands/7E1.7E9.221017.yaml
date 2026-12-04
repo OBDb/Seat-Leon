@@ -4,5 +4,8 @@ test_cases:
     LEON_PQ35_ROAD_RESISTANCE: -2.218
   response: '7E90462101776'
 - expected_values:
+    LEON_PQ35_ROAD_RESISTANCE: 0.023
+  response: 7E9046210177F
+- expected_values:
     LEON_PQ35_ROAD_RESISTANCE: 2.762
   response: 7E9046210178A

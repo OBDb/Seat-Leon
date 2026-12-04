@@ -1,6 +1,9 @@
 command_id: 746.7B0.222613|fc=1
 test_cases:
 - expected_values:
+    LEON_CABIN_T: 21.1
+  response: 7B00562261300D3
+- expected_values:
     LEON_CABIN_T: 24.4
   response: 7B00562261300F4
 - expected_values:

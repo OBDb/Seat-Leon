@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22441C
 test_cases:
 - expected_values:
+    LEON_ENG_T_MANAGEMENT_ACTUATOR_STOP: 139
+  response: 7E80562441C008B
+- expected_values:
     LEON_ENG_T_MANAGEMENT_ACTUATOR_STOP: 658
   response: 7E80562441C0292

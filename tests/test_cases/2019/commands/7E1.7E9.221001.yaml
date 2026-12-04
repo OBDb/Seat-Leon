@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_TIRE_FR_SPD_V3: 255
   response: 7E9056210018B00
+- expected_values:
+    LEON_TIRE_FR_SPD_V3: 255
+  response: '7E9056210019200'

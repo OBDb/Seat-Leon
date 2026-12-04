@@ -4,6 +4,9 @@ test_cases:
     LEON_PQ35_CLUTCH_1_ACTUAL_P: 0.06
   response: 7E9056238EB0600
 - expected_values:
+    LEON_PQ35_CLUTCH_1_ACTUAL_P: 0.15
+  response: 7E9056238EB0F00
+- expected_values:
     LEON_PQ35_CLUTCH_1_ACTUAL_P: 3.19
   response: 7E9056238EB3F01
 - expected_values:

@@ -7,6 +7,9 @@ test_cases:
     LEON_INJ_SPD_INJ_2: 100.75
   response: 7E8056210A60193
 - expected_values:
+    LEON_INJ_SPD_INJ_2: 101.5
+  response: 7E8056210A60196
+- expected_values:
     LEON_INJ_SPD_INJ_2: 101.75
   response: 7E8056210A60197
 - expected_values:

@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221490
 test_cases:
 - expected_values:
+    LEON_BRAKE_BOOSTER_LOW_P_ACT: 0.03906
+  response: '7E8056214900001'
+- expected_values:
     LEON_BRAKE_BOOSTER_LOW_P_ACT: 675.94615
   response: '7E8056214904398'
 - expected_values:

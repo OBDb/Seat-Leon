@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_CHARGE_AIR_P: 7.45098
   response: '77E0462221113'
+- expected_values:
+    LEON_CHARGE_AIR_P: 7.84314
+  response: '77E0462221114'

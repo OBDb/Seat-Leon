@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_TCO_1_SYS: 96
   response: 7E8046211CD88
+- expected_values:
+    LEON_TCO_1_SYS: 98
+  response: 7E8046211CD8A

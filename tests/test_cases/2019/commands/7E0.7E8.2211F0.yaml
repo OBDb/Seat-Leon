@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
+    LEON_BOOST_P_ACT: 43.60156
+  response: 7E8056211F015CD
+- expected_values:
     LEON_BOOST_P_ACT: 96.58594
   response: 7E8056211F0304B
 - expected_values:

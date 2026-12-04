@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_MEAN_ENG_AIR_MASS: 11
   response: 7E805622032000B
+- expected_values:
+    LEON_MEAN_ENG_AIR_MASS: 30
+  response: 7E805622032001E

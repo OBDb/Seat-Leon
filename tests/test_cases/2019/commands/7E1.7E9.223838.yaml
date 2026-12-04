@@ -1,8 +1,17 @@
 command_id: 7E1.7E9.223838
 test_cases:
 - expected_values:
+    LEON_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: -600
+  response: 7E90562383820D1
+- expected_values:
     LEON_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: 17.7
   response: '7E9056238386201'
+- expected_values:
+    LEON_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: 32.8
+  response: '7E9056238389002'
+- expected_values:
+    LEON_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: 125.75
+  response: 7E905623838D309
 - expected_values:
     LEON_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: 63.7
   response: 7E905623838FA04

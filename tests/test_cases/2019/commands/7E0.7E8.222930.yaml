@@ -10,5 +10,8 @@ test_cases:
     LEON_CAM_ADJ_INT_BANK_1: 12.19
   response: 7E80562293004C3
 - expected_values:
+    LEON_CAM_ADJ_INT_BANK_1: 32.72
+  response: 7E8056229300CC8
+- expected_values:
     LEON_CAM_ADJ_INT_BANK_1: 38.23
   response: 7E8056229300EEF

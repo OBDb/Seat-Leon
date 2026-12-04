@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_OIL_P_SWITCH_PISTON: 0
   response: '7E80462427000'
+- expected_values:
+    LEON_OIL_P_SWITCH_PISTON: 1
+  response: '7E80462427001'
