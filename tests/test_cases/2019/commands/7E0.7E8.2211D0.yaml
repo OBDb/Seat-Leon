@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211D0
 test_cases:
 - expected_values:
+    LEON_TCO_1_ST: 9
+  response: 7E8046211D031
+- expected_values:
     LEON_TCO_1_ST: 69
   response: 7E8046211D06D
 - expected_values:

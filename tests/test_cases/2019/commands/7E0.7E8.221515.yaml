@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     LEON_CAT_T_CALC: 545
   response: '7E80462151577'
+- expected_values:
+    LEON_CAT_T_CALC: 485
+  response: 7E8056215156B00

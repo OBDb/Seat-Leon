@@ -7,6 +7,12 @@ test_cases:
     77D21FFFFFFFEFFFEFF
     77D22FEAAAAAAAAAAAA
 - expected_values:
+    LEON_FL_VSS_V2: 27.8
+  response: |-
+    77D100E621800011680
+    77D21FFFFFFFFFFFFFF
+    77D22FFAAAAAAAAAAAA
+- expected_values:
     LEON_FL_VSS_V2: 36.5
   response: |-
     77D100E621800016D80

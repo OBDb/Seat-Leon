@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_TQ_LIM_7E0: 220
   response: 7E80562203F0898
+- expected_values:
+    LEON_TQ_LIM_7E0: 265.2
+  response: 7E80562203F0A5C

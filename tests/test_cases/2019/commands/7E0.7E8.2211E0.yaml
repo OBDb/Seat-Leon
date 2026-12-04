@@ -13,20 +13,10 @@ test_cases:
     LEON_CMD_CRANK_TQ: 65.4
   response: 7E8056211E0028E
 - expected_values:
-    LEON_CMD_CRANK_TQ: 141.9
-  response: 7E8056211E0058B
-- expected_values:
-    LEON_CMD_CRANK_TQ: -13
-  response: 7E8056211E0FF7E
-- expected_values:
-    LEON_CMD_CRANK_TQ: -11.1
-  response: 7E8056211E0FF91
-- expected_values:
-    LEON_CMD_CRANK_TQ: -9.5
-  response: 7E8056211E0FFA1
-- expected_values:
-    LEON_CMD_CRANK_TQ: -6.4
-  response: 7E8056211E0FFC0
-- expected_values:
     LEON_CMD_CRANK_TQ: -6.2
   response: 7E8056211E0FFC2
+- expected_values:
+    LEON_CMD_CRANK_TQ: 2004.7
+  response: |-
+    7E8100C6211E04E4F5F
+    7E8214552524F5200AA

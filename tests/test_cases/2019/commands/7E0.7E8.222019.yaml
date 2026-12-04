@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_CAM_ADJ_EXH_SPEC: 0
   response: '7E8056220190000'
+- expected_values:
+    LEON_CAM_ADJ_EXH_SPEC: 4
+  response: '7E8056220190028'

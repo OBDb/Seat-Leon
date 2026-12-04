@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_TI_MES4_PLS_1_1: 0
   response: 7E8056213A10000
+- expected_values:
+    LEON_TI_MES4_PLS_1_1: 1.004
+  response: 7E8056213A100FB

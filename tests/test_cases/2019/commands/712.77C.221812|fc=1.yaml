@@ -4,6 +4,9 @@ test_cases:
     LEON_MQB_SWA: 348.185
   response: 77C066218120AE101
 - expected_values:
+    LEON_MQB_SWA: 450.435
+  response: 77C066218120E1301
+- expected_values:
     LEON_MQB_SWA: -15.19
   response: 77C06621812FF8601
 - expected_values:

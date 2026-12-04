@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_PSN_EDGE_REL_AD_CAM_SAVE_1: 1.1875
   response: '7E8056211860013'
+- expected_values:
+    LEON_PSN_EDGE_REL_AD_CAM_SAVE_1: 1.4375
+  response: '7E8056211860017'

@@ -5,4 +5,13 @@ test_cases:
   response: 7E905623852ACFC
 - expected_values:
     LEON_MQB_DQ250_ACUTAL_POS_GEAR_POSER_A: 0
+  response: 7E905623852AFFC
+- expected_values:
+    LEON_MQB_DQ250_ACUTAL_POS_GEAR_POSER_A: 0
+  response: 7E905623852C1FC
+- expected_values:
+    LEON_MQB_DQ250_ACUTAL_POS_GEAR_POSER_A: 0
   response: 7E905623852C3FF
+- expected_values:
+    LEON_MQB_DQ250_ACUTAL_POS_GEAR_POSER_A: 0
+  response: 7E905623852E5FF

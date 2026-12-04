@@ -4,5 +4,14 @@ test_cases:
     LEON_MQB_OUTPUT_SHAFT_1: 0
   response: 7E90562380E0000
 - expected_values:
+    LEON_MQB_OUTPUT_SHAFT_1: 300
+  response: 7E90562380E2C01
+- expected_values:
+    LEON_MQB_OUTPUT_SHAFT_1: 144
+  response: 7E90562380E9000
+- expected_values:
     LEON_MQB_OUTPUT_SHAFT_1: 151
   response: 7E90562380E9700
+- expected_values:
+    LEON_MQB_OUTPUT_SHAFT_1: 238
+  response: 7E90562380EEE00

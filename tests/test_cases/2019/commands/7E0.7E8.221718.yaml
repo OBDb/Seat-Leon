@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221718
 test_cases:
 - expected_values:
+    LEON_EARLY_IGN_CNT_TOT_2: 0
+  response: '7E8056217180000'
+- expected_values:
     LEON_EARLY_IGN_CNT_TOT_2: 2
   response: '7E8056217180002'
 - expected_values:

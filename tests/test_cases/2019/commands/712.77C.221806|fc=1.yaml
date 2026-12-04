@@ -1,6 +1,9 @@
 command_id: 712.77C.221806|fc=1
 test_cases:
 - expected_values:
+    LEON_STEER_WHL_TQ_SENS_2: 0.69727
+  response: 77C06621806009100
+- expected_values:
     LEON_STEER_WHL_TQ_SENS_2: 3.52765
   response: 77C06621806031500
 - expected_values:

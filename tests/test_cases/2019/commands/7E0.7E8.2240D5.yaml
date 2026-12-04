@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2240D5
 test_cases:
 - expected_values:
+    LEON_EOT_SENS_2: 69
+  response: 7E8056240D502B2
+- expected_values:
     LEON_EOT_SENS_2: 90
   response: 7E8056240D50384
 - expected_values:

@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     LEON_THERMOSTAT_ACT: 61.69418
   response: 7E80562441813BE
+- expected_values:
+    LEON_THERMOSTAT_ACT: 100
+  response: 7E80562441822DD

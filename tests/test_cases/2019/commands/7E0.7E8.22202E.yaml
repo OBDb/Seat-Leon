@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_ECT_DIFF_ENG: 13.5
   response: 7E80562202E0087
+- expected_values:
+    LEON_ECT_DIFF_ENG: 92.2
+  response: 7E80562202E039A

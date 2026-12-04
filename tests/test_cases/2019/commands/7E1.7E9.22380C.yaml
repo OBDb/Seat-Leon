@@ -1,8 +1,17 @@
 command_id: 7E1.7E9.22380C
 test_cases:
 - expected_values:
+    LEON_MQB_INPUT_SHAFT_1: 1335
+  response: 7E90562380C3705
+- expected_values:
+    LEON_MQB_INPUT_SHAFT_1: 1397
+  response: 7E90562380C7505
+- expected_values:
     LEON_MQB_INPUT_SHAFT_1: 926
   response: 7E90562380C9E03
+- expected_values:
+    LEON_MQB_INPUT_SHAFT_1: 1229
+  response: 7E90562380CCD04
 - expected_values:
     LEON_MQB_INPUT_SHAFT_1: 1517
   response: 7E90562380CED05

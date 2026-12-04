@@ -4,6 +4,9 @@ test_cases:
     LEON_TQ_REQ_SUM_AUXILIARY: 0
   response: 7E80562209B0000
 - expected_values:
+    LEON_TQ_REQ_SUM_AUXILIARY: 4.5
+  response: 7E80562209B002D
+- expected_values:
     LEON_TQ_REQ_SUM_AUXILIARY: 9.1
   response: 7E80562209B005B
 - expected_values:

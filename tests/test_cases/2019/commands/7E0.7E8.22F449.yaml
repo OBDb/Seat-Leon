@@ -10,6 +10,9 @@ test_cases:
     LEON_ACCEL_PEDAL_POS_1: 23.52941
   response: 7E80462F4493C
 - expected_values:
+    LEON_ACCEL_PEDAL_POS_1: 34.11765
+  response: 7E80462F44957
+- expected_values:
     LEON_ACCEL_PEDAL_POS_1: 34.90196
   response: 7E80462F44959
 - expected_values:

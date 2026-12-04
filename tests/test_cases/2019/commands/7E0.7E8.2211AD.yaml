@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211AD
 test_cases:
 - expected_values:
+    LEON_MAF_CMD: 0
+  response: 7E8056211AD0000
+- expected_values:
     LEON_MAF_CMD: 6.1
   response: 7E8056211AD003D
 - expected_values:

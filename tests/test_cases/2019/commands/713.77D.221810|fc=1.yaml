@@ -18,5 +18,20 @@ test_cases:
 - expected_values:
     LEON_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-
+    77D100C6218100103FC
+    77D21FC4E000002ACAA
+- expected_values:
+    LEON_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
     77D100C621810010F64
     77D21FC37000002ACAA
+- expected_values:
+    LEON_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C62181001FFEC
+    77D21FC4E0000021CAA
+- expected_values:
+    LEON_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C62181001FFEC
+    77D21FC50000002E2AA

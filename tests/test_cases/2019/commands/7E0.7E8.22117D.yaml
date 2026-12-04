@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_N_32: 736
   response: 7E80462117D17
+- expected_values:
+    LEON_N_32: 1440
+  response: 7E80462117D2D

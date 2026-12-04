@@ -4,6 +4,9 @@ test_cases:
     LEON_MEAN_INJ_QTY: 8
   response: '7E8056220970008'
 - expected_values:
+    LEON_MEAN_INJ_QTY: 14
+  response: 7E805622097000E
+- expected_values:
     LEON_MEAN_INJ_QTY: 30
   response: 7E805622097001E
 - expected_values:

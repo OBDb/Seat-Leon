@@ -7,6 +7,9 @@ test_cases:
     LEON_KNOCK_SENS_CYL_2: 0.444
   response: 7E80562396101BC
 - expected_values:
+    LEON_KNOCK_SENS_CYL_2: 0.671
+  response: 7E805623961029F
+- expected_values:
     LEON_KNOCK_SENS_CYL_2: 0.737
   response: 7E80562396102E1
 - expected_values:
