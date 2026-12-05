@@ -4,6 +4,9 @@ test_cases:
     LEON_TCO_1_ST: 9
   response: 7E8046211D031
 - expected_values:
+    LEON_TCO_1_ST: 43
+  response: 7E8046211D053
+- expected_values:
     LEON_TCO_1_ST: 69
   response: 7E8046211D06D
 - expected_values:

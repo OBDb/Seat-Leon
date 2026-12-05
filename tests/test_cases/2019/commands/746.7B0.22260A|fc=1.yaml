@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_OUTSIDE_T_SYSTEM: 16
   response: 7B00462260A20
+- expected_values:
+    LEON_OUTSIDE_T_SYSTEM: -1
+  response: 7B00462260AFE

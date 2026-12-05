@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.224419
 test_cases:
 - expected_values:
-    LEON_ENG_T_MANAGEMENT: 1477
-  response: 7E80562441905C5
+    LEON_ENG_T_MANAGEMENT: 1268
+  response: 7E80562441904F4
 - expected_values:
     LEON_ENG_T_MANAGEMENT: 6502
   response: '7E8056244191966'
-- expected_values:
-    LEON_ENG_T_MANAGEMENT: 9458
-  response: 7E80562441924F2
 - expected_values:
     LEON_ENG_T_MANAGEMENT: 12463
   response: 7E80562441930AF

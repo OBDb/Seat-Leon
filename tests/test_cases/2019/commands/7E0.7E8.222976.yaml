@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_EXH_GAS_T_SENS_1: 1110
   response: 7E8056229762B5C
+- expected_values:
+    LEON_EXH_GAS_T_SENS_1: -40
+  response: 7E805622976FE70

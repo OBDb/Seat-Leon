@@ -4,6 +4,9 @@ test_cases:
     LEON_IGA_IGC_2: -6.76925
   response: 7E80462138C4D
 - expected_values:
+    LEON_IGA_IGC_2: -4.8955
+  response: 7E80462138C52
+- expected_values:
     LEON_IGA_IGC_2: -2.27225
   response: 7E80462138C59
 - expected_values:

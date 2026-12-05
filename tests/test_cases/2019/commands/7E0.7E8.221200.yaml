@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_EA888B_BOOST_P_CTRL_1: 78.68
   response: 7E8056212001CC4
+- expected_values:
+    LEON_EA888B_BOOST_P_CTRL_1: 81.49
+  response: 7E8056212001DAD

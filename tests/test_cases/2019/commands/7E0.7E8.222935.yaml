@@ -4,6 +4,9 @@ test_cases:
     LEON_ECT_ENG_START: 9
   response: 7E805622935005A
 - expected_values:
+    LEON_ECT_ENG_START: 42.7
+  response: 7E80562293501AB
+- expected_values:
     LEON_ECT_ENG_START: 69
   response: 7E80562293502B2
 - expected_values:

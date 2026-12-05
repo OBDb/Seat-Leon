@@ -16,5 +16,8 @@ test_cases:
     LEON_T_SENS_ENG_T: 96.7
   response: 7E80562392A03C7
 - expected_values:
+    LEON_T_SENS_ENG_T: 97.5
+  response: 7E80562392A03CF
+- expected_values:
     LEON_T_SENS_ENG_T: 98.2
   response: 7E80562392A03D6

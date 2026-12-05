@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221133
 test_cases:
 - expected_values:
+    LEON_SEG_AD_MMV_ER_MID_1: -4.10034
+  response: 7E805621133BCD2
+- expected_values:
     LEON_SEG_AD_MMV_ER_MID_1: -4.09677
   response: 7E805621133BCE1

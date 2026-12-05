@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_SEG_AD_MMV_ER_MID_2: -0.04792
   response: 7E805621134FF37
+- expected_values:
+    LEON_SEG_AD_MMV_ER_MID_2: -0.04721
+  response: 7E805621134FF3A

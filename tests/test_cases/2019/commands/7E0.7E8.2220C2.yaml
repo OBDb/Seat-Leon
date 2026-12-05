@@ -13,5 +13,8 @@ test_cases:
     LEON_WEAR_INDEX_0_NEW_ENG: 0.01984
   response: 7E8056220C2000D
 - expected_values:
+    LEON_WEAR_INDEX_0_NEW_ENG: 0.02289
+  response: 7E8056220C2000F
+- expected_values:
     LEON_WEAR_INDEX_0_NEW_ENG: 0.13275
   response: 7E8056220C20057

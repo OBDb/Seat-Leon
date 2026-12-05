@@ -13,5 +13,8 @@ test_cases:
     LEON_NL_PRE_2: 0.25215
   response: 7E8056213F80CE9
 - expected_values:
+    LEON_NL_PRE_2: 0.29976
+  response: 7E8056213F80F59
+- expected_values:
     LEON_NL_PRE_2: 0.38666
   response: 7E8056213F813CC

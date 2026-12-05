@@ -7,6 +7,9 @@ test_cases:
     LEON_AVG_INJ_TIME_7E0: 0.9
   response: '7E80462200309'
 - expected_values:
+    LEON_AVG_INJ_TIME_7E0: 3.8
+  response: '7E80462200326'
+- expected_values:
     LEON_AVG_INJ_TIME_7E0: 4.1
   response: '7E80462200329'
 - expected_values:

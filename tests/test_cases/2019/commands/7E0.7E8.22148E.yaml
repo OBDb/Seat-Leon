@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_CTR_MIS_DC_MMV_CYL_1: 0
   response: 7E80562148E0000
+- expected_values:
+    LEON_CTR_MIS_DC_MMV_CYL_1: 1
+  response: 7E80562148E0001
