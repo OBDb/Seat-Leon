@@ -4,5 +4,5 @@ test_cases:
     LEON_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    LEON_VSS: 79
-  response: 7E80462F40D4F
+    LEON_VSS: 102
+  response: 7E80462F40D66
