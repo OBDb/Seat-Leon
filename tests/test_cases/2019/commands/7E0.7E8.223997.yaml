@@ -7,6 +7,9 @@ test_cases:
     LEON_MIXTURE_ADPT_FACTOR_IDLE: -4.64
   response: 7E805623997FE30
 - expected_values:
+    LEON_MIXTURE_ADPT_FACTOR_IDLE: -2.47
+  response: 7E805623997FF09
+- expected_values:
     LEON_MIXTURE_ADPT_FACTOR_IDLE: -1.53
   response: 7E805623997FF67
 - expected_values:

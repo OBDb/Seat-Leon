@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_RAT_EVAPORATED_FUEL_ACT: 0
   response: '7E80462171100'
+- expected_values:
+    LEON_RAT_EVAPORATED_FUEL_ACT: 0
+  response: '7E8056217110000'

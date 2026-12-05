@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2251D6
 test_cases:
 - expected_values:
+    LEON_FUEL_CONS_PER: 79.14
+  response: 7E8056251D61EEA
+- expected_values:
     LEON_FUEL_CONS_PER: 92.52
   response: 7E8056251D62424

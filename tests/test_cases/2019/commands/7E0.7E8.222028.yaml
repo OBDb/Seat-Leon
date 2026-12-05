@@ -7,5 +7,8 @@ test_cases:
     LEON_ACTIVATION_FUEL_PMP: 51.74
   response: '7E8056220281436'
 - expected_values:
+    LEON_ACTIVATION_FUEL_PMP: 52.04
+  response: '7E8056220281454'
+- expected_values:
     LEON_ACTIVATION_FUEL_PMP: 54.93
   response: '7E8056220281575'

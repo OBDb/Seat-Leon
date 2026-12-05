@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_MQB_DQ250_SPECIFIED_IDLE_RPM: 600
   response: '7E9056238715802'
+- expected_values:
+    LEON_MQB_DQ250_SPECIFIED_IDLE_RPM: 911
+  response: 7E9056238718F03

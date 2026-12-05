@@ -4,5 +4,5 @@ test_cases:
     LEON_FUEL_CONS_ACT_DRIVE: 0.21
   response: '7E8056215190015'
 - expected_values:
-    LEON_FUEL_CONS_ACT_DRIVE: 1.37
-  response: '7E8056215190089'
+    LEON_FUEL_CONS_ACT_DRIVE: 32.96
+  response: 7E8056215190CE0

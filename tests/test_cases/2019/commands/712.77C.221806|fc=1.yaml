@@ -4,6 +4,9 @@ test_cases:
     LEON_STEER_WHL_TQ_SENS_2: 0.69727
   response: 77C06621806009100
 - expected_values:
+    LEON_STEER_WHL_TQ_SENS_2: 2.11246
+  response: 77C0662180601D300
+- expected_values:
     LEON_STEER_WHL_TQ_SENS_2: 3.52765
   response: 77C06621806031500
 - expected_values:

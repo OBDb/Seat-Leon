@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     LEON_MQB_DQ250_VEHICLE_SPD_FROM_TRANSMISSION: 44.7
   response: 7E90562100ABF01
+- expected_values:
+    LEON_MQB_DQ250_VEHICLE_SPD_FROM_TRANSMISSION: 22.1
+  response: 7E90562100ADD00

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_FUEL_T_7E0: 51
   response: 7E80562203E01FE
+- expected_values:
+    LEON_FUEL_T_7E0: 63
+  response: 7E80562203E0276

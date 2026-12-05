@@ -10,6 +10,9 @@ test_cases:
     LEON_FUEL_HIGH_P_ACT: 105.6
   response: '7E8056220270420'
 - expected_values:
+    LEON_FUEL_HIGH_P_ACT: 116.2
+  response: 7E805622027048A
+- expected_values:
     LEON_FUEL_HIGH_P_ACT: 136.3
   response: '7E8056220270553'
 - expected_values:
