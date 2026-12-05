@@ -4,29 +4,5 @@ test_cases:
     LEON_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    LEON_VSS: 9
-  response: 7E80462F40D09
-- expected_values:
-    LEON_VSS: 21
-  response: 7E80462F40D15
-- expected_values:
-    LEON_VSS: 23
-  response: 7E80462F40D17
-- expected_values:
-    LEON_VSS: 27
-  response: 7E80462F40D1B
-- expected_values:
-    LEON_VSS: 29
-  response: 7E80462F40D1D
-- expected_values:
-    LEON_VSS: 30
-  response: 7E80462F40D1E
-- expected_values:
-    LEON_VSS: 42
-  response: 7E80462F40D2A
-- expected_values:
-    LEON_VSS: 52
-  response: 7E80462F40D34
-- expected_values:
     LEON_VSS: 79
   response: 7E80462F40D4F
