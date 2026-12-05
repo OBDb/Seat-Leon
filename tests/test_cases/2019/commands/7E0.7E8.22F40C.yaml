@@ -7,6 +7,9 @@ test_cases:
     LEON_RPM: 712.5
   response: 7E80562F40C0B22
 - expected_values:
+    LEON_RPM: 760
+  response: 7E80562F40C0BE0
+- expected_values:
     LEON_RPM: 1215
   response: 7E80562F40C12FC
 - expected_values:

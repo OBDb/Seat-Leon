@@ -4,6 +4,9 @@ test_cases:
     LEON_FUEL_LOW_P_ACT: 5.005
   response: 7E805622025138D
 - expected_values:
+    LEON_FUEL_LOW_P_ACT: 5.05
+  response: 7E80562202513BA
+- expected_values:
     LEON_FUEL_LOW_P_ACT: 5.374
   response: 7E80562202514FE
 - expected_values:

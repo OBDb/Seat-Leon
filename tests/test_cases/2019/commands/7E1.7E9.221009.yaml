@@ -4,6 +4,9 @@ test_cases:
     LEON_MQB_DQ250_SPD_OUTPUT: 270
   response: 7E9056210090E01
 - expected_values:
+    LEON_MQB_DQ250_SPD_OUTPUT: 275
+  response: '7E9056210091301'
+- expected_values:
     LEON_MQB_DQ250_SPD_OUTPUT: 335
   response: 7E9056210094F01
 - expected_values:

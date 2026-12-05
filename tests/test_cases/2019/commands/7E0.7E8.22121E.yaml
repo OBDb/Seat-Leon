@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_SPEC_VALUE_RAIL_P: 200000
   response: 7E80562121E07D0
+- expected_values:
+    LEON_SPEC_VALUE_RAIL_P: 200300
+  response: 7E80562121E07D3

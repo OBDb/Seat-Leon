@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     LEON_FUEL_CONS: 8.11
   response: 7E80562113F032B
+- expected_values:
+    LEON_FUEL_CONS: 496.41
+  response: 7E80562113FC1E9

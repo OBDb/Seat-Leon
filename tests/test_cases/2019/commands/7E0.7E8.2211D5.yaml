@@ -16,6 +16,9 @@ test_cases:
     LEON_HIGH_FUEL_P: 0.729
   response: 7E8056211D505B2
 - expected_values:
+    LEON_HIGH_FUEL_P: 2.48
+  response: 7E8056211D51360
+- expected_values:
     LEON_HIGH_FUEL_P: -0.289
   response: 7E8056211D5FDBE
 - expected_values:

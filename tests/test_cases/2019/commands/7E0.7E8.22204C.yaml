@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_FUEL_RATE: 0.73
   response: 7E80562204C0049
+- expected_values:
+    LEON_FUEL_RATE: 1.92
+  response: 7E80562204C00C0
