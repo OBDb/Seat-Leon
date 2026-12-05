@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
+    LEON_RUNTM: 315
+  response: 7E80562F41F013B
+- expected_values:
     LEON_RUNTM: 1031
   response: 7E80562F41F0407
 - expected_values:

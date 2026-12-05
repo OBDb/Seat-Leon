@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.222206
 test_cases:
 - expected_values:
+    LEON_PQ35_FUEL_LEVEL_7E0_2206: 32
+  response: '7E80462220620'
+- expected_values:
     LEON_PQ35_FUEL_LEVEL_7E0_2206: 35
   response: '7E80462220623'

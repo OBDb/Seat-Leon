@@ -1,6 +1,9 @@
 command_id: 714.77E.221014
 test_cases:
 - expected_values:
+    LEON_AAT: 0
+  response: '77E0462101464'
+- expected_values:
     LEON_AAT: 14
   response: '77E0462101480'
 - expected_values:

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_MQB_RECIRC_FLAP_FRESH_THR: 207
   response: 7B00562262000CF
+- expected_values:
+    LEON_MQB_RECIRC_FLAP_FRESH_THR: 210
+  response: 7B00562262000D2
