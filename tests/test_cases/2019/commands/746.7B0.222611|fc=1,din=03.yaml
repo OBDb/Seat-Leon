@@ -10,5 +10,8 @@ test_cases:
     LEON_CLIMATE_LEG_DEFL_T: 27.66667
   response: 7B00462261153
 - expected_values:
+    LEON_CLIMATE_LEG_DEFL_T: 43
+  response: 7B00462261181
+- expected_values:
     LEON_CLIMATE_LEG_DEFL_T: 49
   response: 7B00462261193

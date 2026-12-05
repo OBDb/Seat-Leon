@@ -4,6 +4,9 @@ test_cases:
     LEON_ECT_RADIATOR_OUTLET_ACT: 5.8
   response: 7E80562202B003A
 - expected_values:
+    LEON_ECT_RADIATOR_OUTLET_ACT: 43.9
+  response: 7E80562202B01B7
+- expected_values:
     LEON_ECT_RADIATOR_OUTLET_ACT: 81.1
   response: 7E80562202B032B
 - expected_values:

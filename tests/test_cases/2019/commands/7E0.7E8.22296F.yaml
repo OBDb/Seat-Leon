@@ -19,5 +19,8 @@ test_cases:
     LEON_EXH_GAS_T_BEFORE: 309.9
   response: 7E80562296F0C1B
 - expected_values:
+    LEON_EXH_GAS_T_BEFORE: 439.7
+  response: 7E80562296F112D
+- expected_values:
     LEON_EXH_GAS_T_BEFORE: 452.9
   response: 7E80562296F11B1

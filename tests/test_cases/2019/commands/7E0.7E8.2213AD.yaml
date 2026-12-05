@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_TI_1_MPI_1: 3.988
   response: 7E8056213AD03E5
+- expected_values:
+    LEON_TI_1_MPI_1: 4.808
+  response: 7E8056213AD04B2

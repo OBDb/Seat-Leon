@@ -7,6 +7,9 @@ test_cases:
     LEON_ENG_DRAG_TQ: 15.3
   response: 7E80562209C0099
 - expected_values:
+    LEON_ENG_DRAG_TQ: 15.7
+  response: 7E80562209C009D
+- expected_values:
     LEON_ENG_DRAG_TQ: 16
   response: 7E80562209C00A0
 - expected_values:

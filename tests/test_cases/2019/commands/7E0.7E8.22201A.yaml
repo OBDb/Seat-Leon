@@ -4,5 +4,8 @@ test_cases:
     LEON_CAM_ADJ_EXH_ACT: 0
   response: 7E80562201A0000
 - expected_values:
+    LEON_CAM_ADJ_EXH_ACT: 1.3
+  response: 7E80562201A000D
+- expected_values:
     LEON_CAM_ADJ_EXH_ACT: 3.3
   response: 7E80562201A0021

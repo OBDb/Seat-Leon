@@ -10,5 +10,8 @@ test_cases:
     LEON_MAF_RATE: 8.75
   response: 7E8056213CD0118
 - expected_values:
+    LEON_MAF_RATE: 15.25
+  response: 7E8056213CD01E8
+- expected_values:
     LEON_MAF_RATE: 17.3125
   response: 7E8056213CD022A

@@ -10,6 +10,9 @@ test_cases:
     LEON_ENG_TQ_7E0: 26.9
   response: 7E80562437C010D
 - expected_values:
+    LEON_ENG_TQ_7E0: -20
+  response: 7E80562437CFF38
+- expected_values:
     LEON_ENG_TQ_7E0: -1.1
   response: 7E80562437CFFF5
 - expected_values:

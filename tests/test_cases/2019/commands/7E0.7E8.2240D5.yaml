@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_EOT_SENS_2: 93
   response: 7E8056240D503A2
+- expected_values:
+    LEON_EOT_SENS_2: 97
+  response: 7E8056240D503CA

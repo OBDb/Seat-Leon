@@ -4,6 +4,9 @@ test_cases:
     LEON_GEN_LOAD_SIG: 0.03
   response: '7E8056220500003'
 - expected_values:
+    LEON_GEN_LOAD_SIG: 22.6
+  response: 7E80562205008D4
+- expected_values:
     LEON_GEN_LOAD_SIG: 29.05
   response: 7E8056220500B59
 - expected_values:

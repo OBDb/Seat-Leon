@@ -10,5 +10,5 @@ test_cases:
     LEON_REQ_TQ_AMOUNT: 8.1
   response: 7E8056210BE0051
 - expected_values:
-    LEON_REQ_TQ_AMOUNT: 33.1
-  response: 7E8056210BE014B
+    LEON_REQ_TQ_AMOUNT: 32.8
+  response: 7E8056210BE0148

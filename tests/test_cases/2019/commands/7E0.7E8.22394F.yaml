@@ -10,5 +10,8 @@ test_cases:
     LEON_MAF_OVER_THROTTLE: 9
   response: 7E80562394F0009
 - expected_values:
+    LEON_MAF_OVER_THROTTLE: 13
+  response: 7E80562394F000D
+- expected_values:
     LEON_MAF_OVER_THROTTLE: 33
   response: 7E80562394F0021

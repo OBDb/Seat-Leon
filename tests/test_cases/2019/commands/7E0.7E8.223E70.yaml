@@ -7,6 +7,9 @@ test_cases:
     LEON_INT_MANIFOLD_P_RAW: 0.32
   response: 7E805623E700140
 - expected_values:
+    LEON_INT_MANIFOLD_P_RAW: 0.36
+  response: 7E805623E700168
+- expected_values:
     LEON_INT_MANIFOLD_P_RAW: 1.005
   response: 7E805623E7003ED
 - expected_values:

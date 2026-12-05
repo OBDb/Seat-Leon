@@ -4,6 +4,9 @@ test_cases:
     LEON_CABIN_T: 21.1
   response: 7B00562261300D3
 - expected_values:
+    LEON_CABIN_T: 22.9
+  response: 7B00562261300E5
+- expected_values:
     LEON_CABIN_T: 24.4
   response: 7B00562261300F4
 - expected_values:

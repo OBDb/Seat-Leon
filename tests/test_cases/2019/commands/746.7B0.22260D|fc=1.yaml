@@ -10,5 +10,8 @@ test_cases:
     LEON_CLIMATE_FR_R_DEFL_T: 24.33333
   response: 7B00462260D49
 - expected_values:
+    LEON_CLIMATE_FR_R_DEFL_T: 32.33333
+  response: 7B00462260D61
+- expected_values:
     LEON_CLIMATE_FR_R_DEFL_T: 36.33333
   response: 7B00462260D6D

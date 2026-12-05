@@ -7,5 +7,8 @@ test_cases:
     LEON_ENG_AIR_MASS_SPEC: 11
   response: 7E805622037000B
 - expected_values:
+    LEON_ENG_AIR_MASS_SPEC: 14
+  response: 7E805622037000E
+- expected_values:
     LEON_ENG_AIR_MASS_SPEC: 18
   response: '7E8056220370012'

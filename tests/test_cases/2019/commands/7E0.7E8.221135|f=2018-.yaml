@@ -7,5 +7,8 @@ test_cases:
     LEON_COOLANT_T: 95.2
   response: 7E8056211350E63
 - expected_values:
+    LEON_COOLANT_T: 4590
+  response: 7E805621135BDF7
+- expected_values:
     LEON_COOLANT_T: 4591.7
   response: 7E805621135BE08
