@@ -4,26 +4,8 @@ test_cases:
     LEON_CLR_DIST: 907
   response: 7E80562F431038B
 - expected_values:
-    LEON_CLR_DIST: 934
-  response: 7E80562F43103A6
-- expected_values:
-    LEON_CLR_DIST: 5265
-  response: 7E80562F4311491
-- expected_values:
-    LEON_CLR_DIST: 5266
-  response: 7E80562F4311492
-- expected_values:
-    LEON_CLR_DIST: 5267
-  response: 7E80562F4311493
-- expected_values:
-    LEON_CLR_DIST: 5268
-  response: 7E80562F4311494
-- expected_values:
-    LEON_CLR_DIST: 5285
-  response: 7E80562F43114A5
-- expected_values:
-    LEON_CLR_DIST: 5286
-  response: 7E80562F43114A6
-- expected_values:
     LEON_CLR_DIST: 13212
   response: 7E80562F431339C
+- expected_values:
+    LEON_CLR_DIST: 13241
+  response: 7E80562F43133B9
