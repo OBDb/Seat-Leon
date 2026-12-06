@@ -4,8 +4,8 @@ test_cases:
     LEON_ODO: 73245
   response: 77E06622203011E1D
 - expected_values:
-    LEON_ODO: 103916
-  response: 77E066222030195EC
+    LEON_ODO: 78066
+  response: 77E066222030130F2
 - expected_values:
     LEON_ODO: 104714
   response: 77E0662220301990A

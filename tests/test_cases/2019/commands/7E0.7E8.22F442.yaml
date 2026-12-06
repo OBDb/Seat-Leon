@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    LEON_VPWR: 11.914
-  response: 7E80562F4422E8A
+    LEON_VPWR: 11.542
+  response: 7E80562F4422D16
 - expected_values:
     LEON_VPWR: 13.829
   response: 7E80562F4423605

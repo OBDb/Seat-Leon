@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.222104
 test_cases:
 - expected_values:
-    LEON_ATF_T: -38
-  response: '7E9056221040200'
+    LEON_ATF_T: -40
+  response: '7E9056221040000'
 - expected_values:
-    LEON_ATF_T: 38
-  response: 7E9056221044E00
+    LEON_ATF_T: 49
+  response: '7E9056221045900'
