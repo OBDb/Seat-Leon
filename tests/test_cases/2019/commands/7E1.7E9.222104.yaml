@@ -4,5 +4,5 @@ test_cases:
     LEON_ATF_T: -40
   response: '7E9056221040000'
 - expected_values:
-    LEON_ATF_T: 49
-  response: '7E9056221045900'
+    LEON_ATF_T: 59
+  response: '7E9056221046300'

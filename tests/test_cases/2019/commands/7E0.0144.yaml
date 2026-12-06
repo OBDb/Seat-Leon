@@ -4,8 +4,8 @@ test_cases:
     EQ_RAT: 0.88745
   response: '7E80441447198'
 - expected_values:
-    EQ_RAT: 0.94531
-  response: '7E80441447900'
+    EQ_RAT: 0.90625
+  response: '7E80441447400'
 - expected_values:
     EQ_RAT: 1.99
   response: 7E8044144FFFF
