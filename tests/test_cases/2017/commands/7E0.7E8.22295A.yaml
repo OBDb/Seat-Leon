@@ -4,5 +4,5 @@ test_cases:
     LEON_ODO_7E0_7E0: 173870
   response: 7E80662295A02A72E
 - expected_values:
-    LEON_ODO_7E0_7E0: 173883
-  response: 7E80662295A02A73B
+    LEON_ODO_7E0_7E0: 178612
+  response: 7E80662295A02B9B4

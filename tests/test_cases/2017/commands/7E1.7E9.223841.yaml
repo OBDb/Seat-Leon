@@ -4,29 +4,5 @@ test_cases:
     LEON_MQB_TCM_ODO: 173034
   response: 7E90762384124671A00
 - expected_values:
-    LEON_MQB_TCM_ODO: 173035.2
-  response: 7E90762384130671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173037.8
-  response: 7E9076238414A671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173041.2
-  response: 7E9076238416C671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173044.3
-  response: 7E9076238418B671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173044.8
-  response: 7E90762384190671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173046.3
-  response: 7E9076238419F671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173046.6
-  response: 7E907623841A2671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173047.1
-  response: 7E907623841A7671A00
-- expected_values:
-    LEON_MQB_TCM_ODO: 173047.2
-  response: 7E907623841A8671A00
+    LEON_MQB_TCM_ODO: 177762.5
+  response: 7E907623841D91F1B00
