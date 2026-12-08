@@ -7,5 +7,5 @@ test_cases:
     LEON_VSS_7E1: 144
   response: 7E90562F40D901F
 - expected_values:
-    LEON_VSS_7E1: 204
-  response: 7E90562F40DCC01
+    LEON_VSS_7E1: 228
+  response: 7E90562F40DE402

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_MQB_DQ200_CLUTCH_2_ADAPT_BASIC_CHARS_POINT_3_POS: 22.16
   response: 7E9056238FDA808
+- expected_values:
+    LEON_MQB_DQ200_CLUTCH_2_ADAPT_BASIC_CHARS_POINT_3_POS: 22.17
+  response: 7E9056238FDA908

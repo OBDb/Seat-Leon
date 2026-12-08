@@ -25,5 +25,8 @@ test_cases:
     LEON_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: -66
   response: 7E905623839D8FA
 - expected_values:
+    LEON_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: -65.9
+  response: 7E905623839DAFA
+- expected_values:
     LEON_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: 24.8
   response: 7E905623839F001

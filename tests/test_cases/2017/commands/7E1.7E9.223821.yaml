@@ -10,6 +10,9 @@ test_cases:
     LEON_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 34.12
   response: 7E905623821540D
 - expected_values:
+    LEON_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 29.12
+  response: 7E905623821600B
+- expected_values:
     LEON_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 34.73
   response: 7E905623821910D
 - expected_values:

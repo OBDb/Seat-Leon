@@ -30,6 +30,13 @@ test_cases:
     77D22FEAAAAAAAAAAAA
 - expected_values:
     LEON_AIR_GAB_VACUUM_SNS: 0
+    LEON_BRAKE_P_SNS: 0.6
+  response: |-
+    77D100E62181600003C
+    77D21FFFFFFFFFC2DFF
+    77D22FEAAAAAAAAAAAA
+- expected_values:
+    LEON_AIR_GAB_VACUUM_SNS: 0
     LEON_BRAKE_P_SNS: 7.6
   response: |-
     77D100E6218160102F8

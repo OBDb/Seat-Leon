@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G6: -7.99
   response: 7E9056210ACE1FC
+- expected_values:
+    LEON_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G6: -7.98
+  response: 7E9056210ACE2FC

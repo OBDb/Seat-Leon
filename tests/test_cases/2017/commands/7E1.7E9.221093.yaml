@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G4: -2.48
   response: 7E90562109308FF
+- expected_values:
+    LEON_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G4: -2.35
+  response: 7E90562109315FF
