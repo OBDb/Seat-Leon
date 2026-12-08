@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_PQ35_GANGSTELLER_B_ADAPT_NEUTRALPOS: 0.01
   response: '7E9056210920100'
+- expected_values:
+    LEON_PQ35_GANGSTELLER_B_ADAPT_NEUTRALPOS: 0.09
+  response: '7E9056210920900'

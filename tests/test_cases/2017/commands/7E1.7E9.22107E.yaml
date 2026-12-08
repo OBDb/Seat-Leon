@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LEON_PQ35_CLUTCH_2_PROT_ENGAGED_QTY: 28
   response: 7E90762107E1C000000
+- expected_values:
+    LEON_PQ35_CLUTCH_2_PROT_ENGAGED_QTY: 29
+  response: 7E90762107E1D000000
