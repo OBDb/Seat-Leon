@@ -4,11 +4,11 @@ test_cases:
     LEON_VPWR: 11.542
   response: 7E80562F4422D16
 - expected_values:
+    LEON_VPWR: 12.031
+  response: 7E80562F4422EFF
+- expected_values:
     LEON_VPWR: 13.829
   response: 7E80562F4423605
-- expected_values:
-    LEON_VPWR: 14.335
-  response: 7E80562F44237FF
 - expected_values:
     LEON_VPWR: 14.609
   response: 7E80562F4423911
