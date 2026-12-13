@@ -13,6 +13,9 @@ test_cases:
     LEON_BAT_V_2A07: 14.825
   response: 77A05622A072A49
 - expected_values:
+    LEON_BAT_V_2A07: 14.829
+  response: 77A05622A072A4D
+- expected_values:
     LEON_BAT_V_2A07: 14.843
   response: 77A05622A072A5B
 - expected_values:

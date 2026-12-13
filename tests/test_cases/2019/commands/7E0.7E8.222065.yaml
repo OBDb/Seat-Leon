@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.222065
 test_cases:
 - expected_values:
+    LEON_CHG_AIR_P_ACTUATOR: 3.584
+  response: 7E8056220650E00
+- expected_values:
     LEON_CHG_AIR_P_ACTUATOR: 3.652
   response: 7E8056220650E44
 - expected_values:

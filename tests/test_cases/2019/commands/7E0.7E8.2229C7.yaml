@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2229C7
 test_cases:
 - expected_values:
+    LEON_CHG_P_SENS_V: 1.592
+  response: 7E8056229C70638
+- expected_values:
     LEON_CHG_P_SENS_V: 1.606
   response: 7E8056229C70646
 - expected_values:

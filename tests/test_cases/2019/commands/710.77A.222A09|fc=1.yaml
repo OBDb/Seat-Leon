@@ -16,5 +16,8 @@ test_cases:
     LEON_BAT_I: 1.188
   response: 77A07622A09000004A4
 - expected_values:
+    LEON_BAT_I: 2.86
+  response: 77A07622A0900000B2C
+- expected_values:
     LEON_BAT_I: -0.189
   response: 77A07622A09FFFFFF43

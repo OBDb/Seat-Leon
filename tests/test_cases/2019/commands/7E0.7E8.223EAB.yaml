@@ -4,5 +4,8 @@ test_cases:
     LEON_CHG_P_CTRL_VLV_V_POS: 3.67681
   response: 7E805623EAB5E20
 - expected_values:
+    LEON_CHG_P_CTRL_VLV_V_POS: 3.68139
+  response: 7E805623EAB5E3E
+- expected_values:
     LEON_CHG_P_CTRL_VLV_V_POS: 3.69634
   response: 7E805623EAB5EA0

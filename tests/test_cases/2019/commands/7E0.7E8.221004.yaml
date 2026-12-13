@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     LEON_AAT_V2: -1.19531
   response: 7E805621004FF67
+- expected_values:
+    LEON_AAT_V2: -1
+  response: 7E805621004FF80
