@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     LEON_CHG_P_CTRL_VLV_POS_ACT: 1.06
   response: 7E805623EA7006A
+- expected_values:
+    LEON_CHG_P_CTRL_VLV_POS_ACT: 2.69
+  response: 7E805623EA7010D

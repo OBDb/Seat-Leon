@@ -1,32 +1,8 @@
 command_id: 710.77A.222A0A
 test_cases:
 - expected_values:
-    LEON_MQB_BAT_SEN_T: 4
-  response: 77A04622A0A2C
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 10
-  response: 77A04622A0A32
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 12
-  response: 77A04622A0A34
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 13
-  response: 77A04622A0A35
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 16
-  response: 77A04622A0A38
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 17
-  response: 77A04622A0A39
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 27
-  response: 77A04622A0A43
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 28
-  response: 77A04622A0A44
-- expected_values:
-    LEON_MQB_BAT_SEN_T: 29
-  response: 77A04622A0A45
+    LEON_MQB_BAT_SEN_T: 1
+  response: 77A04622A0A29
 - expected_values:
     LEON_MQB_BAT_SEN_T: 30
   response: 77A04622A0A46

@@ -1,6 +1,12 @@
 command_id: 746.7B0.2227C4|fc=1
 test_cases:
 - expected_values:
+    LEON_CABIN_HUMIDITY: 69
+    LEON_WINDSHIELD_T: 17.648
+  response: |-
+    7B010086227C4629BE1
+    7B021648AAAAAAAAAAA
+- expected_values:
     LEON_CABIN_HUMIDITY: 80
     LEON_WINDSHIELD_T: 17.648
   response: |-

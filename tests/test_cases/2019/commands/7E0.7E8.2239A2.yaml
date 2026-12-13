@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     LEON_CHG_P_ACTUATOR_ACT: 1.28174
   response: 7E8056239A20069
+- expected_values:
+    LEON_CHG_P_ACTUATOR_ACT: 3.28368
+  response: 7E8056239A2010D

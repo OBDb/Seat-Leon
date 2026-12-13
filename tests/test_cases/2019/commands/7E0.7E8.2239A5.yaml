@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2239A5
 test_cases:
 - expected_values:
+    LEON_CHG_P_ACTUATOR_ADPT: 736.2
+  response: 7E8056239A50E61
+- expected_values:
     LEON_CHG_P_ACTUATOR_ADPT: 3500
   response: 7E8056239A5445C
 - expected_values:

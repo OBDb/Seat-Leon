@@ -13,6 +13,9 @@ test_cases:
     LEON_T_SENS_ENG_T_V: 0.928
   response: 7E8056240E403A0
 - expected_values:
+    LEON_T_SENS_ENG_T_V: 0.93
+  response: 7E8056240E403A2
+- expected_values:
     LEON_T_SENS_ENG_T_V: 0.941
   response: 7E8056240E403AD
 - expected_values:

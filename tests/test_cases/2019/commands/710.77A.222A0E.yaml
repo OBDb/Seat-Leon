@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LEON_BAT_INT_R: 5.8
   response: 77A04622A0E1D
+- expected_values:
+    LEON_BAT_INT_R: 7.2
+  response: 77A04622A0E24

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LEON_AAT_746: -34
   response: 7B00462260920
+- expected_values:
+    LEON_AAT_746: 77
+  response: 7B004622609FE
