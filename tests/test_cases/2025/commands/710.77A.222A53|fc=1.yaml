@@ -1,0 +1,23 @@
+command_id: 710.77A.222A53|fc=1
+test_cases:
+- expected_values:
+    LEON_DCDC_I: 49
+    LEON_DCDC_I_RSV: 231
+    LEON_DCDC_V_LOW: 14
+  response: |-
+    77A100A622A538C0230
+    77A2102E60200AAAAAA
+- expected_values:
+    LEON_DCDC_I: 43
+    LEON_DCDC_I_RSV: 237
+    LEON_DCDC_V_LOW: 15
+  response: |-
+    77A100A622A5396022A
+    77A2102EC0200AAAAAA
+- expected_values:
+    LEON_DCDC_I: 44
+    LEON_DCDC_I_RSV: 236
+    LEON_DCDC_V_LOW: 15
+  response: |-
+    77A100A622A5396022B
+    77A2102EB0200AAAAAA

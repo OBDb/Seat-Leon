@@ -1,0 +1,5 @@
+command_id: 746.7B0.222607|fc=1
+test_cases:
+- expected_values:
+    LEON_CLIMATE_RAD_FAN_CMD_DUTY: 97.6
+  response: 7B004622607F4

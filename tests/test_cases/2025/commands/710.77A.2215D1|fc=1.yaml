@@ -1,0 +1,14 @@
+command_id: 710.77A.2215D1|fc=1
+test_cases:
+- expected_values:
+    LEON_EM_NV_PWR_LIM: 9800
+    LEON_EM_PWR_LIM: 50
+  response: 77A076215D1030001C4
+- expected_values:
+    LEON_EM_NV_PWR_LIM: 10600
+    LEON_EM_PWR_LIM: 50
+  response: 77A076215D1030001D4
+- expected_values:
+    LEON_EM_NV_PWR_LIM: 10800
+    LEON_EM_PWR_LIM: 50
+  response: 77A076215D1030001D8

@@ -1,0 +1,11 @@
+command_id: 746.7B0.22261F|fc=1
+test_cases:
+- expected_values:
+    LEON_MQB_RECIRC_FLAP_TRG: 400
+  response: 7B00562261F0190
+- expected_values:
+    LEON_MQB_RECIRC_FLAP_TRG: 442
+  response: 7B00562261F01BA
+- expected_values:
+    LEON_MQB_RECIRC_FLAP_TRG: 498
+  response: 7B00562261F01F2

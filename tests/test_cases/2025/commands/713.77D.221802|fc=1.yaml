@@ -1,0 +1,20 @@
+command_id: 713.77D.221802|fc=1
+test_cases:
+- expected_values:
+    LEON_RL_VSS_V2: 759.5
+  response: |-
+    77D10106218021DAB20
+    77D21000680FFFFFFFF
+    77D22FFFF01AAAAAAAA
+- expected_values:
+    LEON_RL_VSS_V2: 764.3
+  response: |-
+    77D10106218021DDB20
+    77D210006A0FFFFFFFF
+    77D22FFFF01AAAAAAAA
+- expected_values:
+    LEON_RL_VSS_V2: 1156.3
+  response: |-
+    77D10106218022D2B20
+    77D210006A0FFFFFFFF
+    77D22FFFF01AAAAAAAA
