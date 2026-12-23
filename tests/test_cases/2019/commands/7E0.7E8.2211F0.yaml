@@ -4,14 +4,14 @@ test_cases:
     LEON_BOOST_P_ACT: 43.60156
   response: 7E8056211F015CD
 - expected_values:
-    LEON_BOOST_P_ACT: 51.96094
-  response: 7E8056211F019FB
-- expected_values:
     LEON_BOOST_P_ACT: 97.55469
   response: 7E8056211F030C7
 - expected_values:
-    LEON_BOOST_P_ACT: 98.13281
-  response: 7E8056211F03111
+    LEON_BOOST_P_ACT: 99.99219
+  response: 7E8056211F031FF
+- expected_values:
+    LEON_BOOST_P_ACT: 100.10156
+  response: 7E8056211F0320D
 - expected_values:
     LEON_BOOST_P_ACT: 115.80469
   response: 7E8056211F039E7
