@@ -1,0 +1,9 @@
+command_id: 710.77A.221512|fc=1
+test_cases:
+- expected_values:
+    LEON_HIGH_V_EM_HVBAT: 2560
+    LEON_HVBAT_ENERGY: 0
+    LEON_NV_ENERGY: 0.25
+  response: |-
+    77A1009621512000005
+    77A21C80000AAAAAAAA

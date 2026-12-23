@@ -1,0 +1,17 @@
+command_id: 710.77A.222AB5|fc=1
+test_cases:
+- expected_values:
+    LEON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB500BD00
+    77A21BD000007FF0000
+- expected_values:
+    LEON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB500BF00
+    77A21BF000007FF0000
+- expected_values:
+    LEON_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB500C000
+    77A21C0000007FF0000

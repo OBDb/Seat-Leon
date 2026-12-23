@@ -1,0 +1,20 @@
+command_id: 710.77A.222AB4|fc=1
+test_cases:
+- expected_values:
+    LEON_HVBAT_CSMP_AVG_INT: 54
+    LEON_RANGE_EST_INT: 0
+  response: |-
+    77A100D622AB400BD00
+    77A2100000000000036
+- expected_values:
+    LEON_HVBAT_CSMP_AVG_INT: 54
+    LEON_RANGE_EST_INT: 0
+  response: |-
+    77A100D622AB400BF00
+    77A2100000000000036
+- expected_values:
+    LEON_HVBAT_CSMP_AVG_INT: 54
+    LEON_RANGE_EST_INT: 0
+  response: |-
+    77A100D622AB400C000
+    77A2100000000000036

@@ -1,0 +1,12 @@
+command_id: 710.77A.222AB6|fc=1
+test_cases:
+- expected_values:
+    LEON_RANGE_V2: 190
+  response: |-
+    77A100A622AB600BE00
+    77A21BE000000AAAAAA
+- expected_values:
+    LEON_RANGE_V2: 200
+  response: |-
+    77A100A622AB600C800
+    77A21C8000000AAAAAA
