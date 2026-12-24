@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221513
+test_cases:
+- expected_values:
+    LEON_ECT_LINEAR: 48.99065
+  response: '7E8056215138152'
+- expected_values:
+    LEON_ECT_LINEAR: 51.30804
+  response: '7E8056215138469'
+- expected_values:
+    LEON_ECT_LINEAR: 53.97407
+  response: 7E80562151387F7
+- expected_values:
+    LEON_ECT_LINEAR: 55.01704
+  response: 7E805621513895B
+- expected_values:
+    LEON_ECT_LINEAR: 56.9858
+  response: 7E8056215138BFB
+- expected_values:
+    LEON_ECT_LINEAR: 58.8403
+  response: 7E8056215138E74
+- expected_values:
+    LEON_ECT_LINEAR: 60.9614
+  response: '7E8056215139148'
+- expected_values:
+    LEON_ECT_LINEAR: 61.64695
+  response: '7E8056215139232'
+- expected_values:
+    LEON_ECT_LINEAR: 64.94286
+  response: '7E8056215139697'
+- expected_values:
+    LEON_ECT_LINEAR: 67.14014
+  response: '7E8056215139985'

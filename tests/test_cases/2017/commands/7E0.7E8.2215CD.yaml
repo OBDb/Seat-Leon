@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2215CD
+test_cases:
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 15.3
+  response: 7E8056215CD0B44
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 15.4
+  response: 7E8056215CD0B45
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 15.6
+  response: 7E8056215CD0B47
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 15.8
+  response: 7E8056215CD0B49
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 15.9
+  response: 7E8056215CD0B4A
+- expected_values:
+    LEON_ECT_RADIATOR_OUTLET_V_1: 16
+  response: 7E8056215CD0B4B

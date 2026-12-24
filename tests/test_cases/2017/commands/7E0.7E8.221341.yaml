@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    LEON_PQ35_CAMS_END: -289
+  response: 7E805621341FA5B
+- expected_values:
+    LEON_PQ35_CAMS_END: -269.6
+  response: 7E805621341FABC
+- expected_values:
+    LEON_PQ35_CAMS_END: -244.6
+  response: 7E805621341FB39
+- expected_values:
+    LEON_PQ35_CAMS_END: -211.2
+  response: 7E805621341FBE0
+- expected_values:
+    LEON_PQ35_CAMS_END: -190.6
+  response: 7E805621341FC47
+- expected_values:
+    LEON_PQ35_CAMS_END: -166.6
+  response: 7E805621341FCBF
+- expected_values:
+    LEON_PQ35_CAMS_END: -144.8
+  response: 7E805621341FD2C
+- expected_values:
+    LEON_PQ35_CAMS_END: -121.8
+  response: 7E805621341FD9F
+- expected_values:
+    LEON_PQ35_CAMS_END: -53.4
+  response: 7E805621341FEF5
+- expected_values:
+    LEON_PQ35_CAMS_END: -45
+  response: 7E805621341FF1F

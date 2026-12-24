@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211D2
+test_cases:
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.0715
+  response: 7E8056211D2FF71
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.0705
+  response: 7E8056211D2FF73
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.0695
+  response: 7E8056211D2FF75
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.069
+  response: 7E8056211D2FF76
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.0645
+  response: 7E8056211D2FF7F
+- expected_values:
+    LEON_HIGH_P_CTRL_ADPT: -0.062
+  response: 7E8056211D2FF84

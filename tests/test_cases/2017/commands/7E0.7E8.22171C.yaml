@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22171C
+test_cases:
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_4: 1.00782
+  response: 7E80562171C2041
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_4: 1.00795
+  response: 7E80562171C2042
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_4: 1.00807
+  response: 7E80562171C2043
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_4: 1.00819
+  response: 7E80562171C2044
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_4: 1.00831
+  response: 7E80562171C2045

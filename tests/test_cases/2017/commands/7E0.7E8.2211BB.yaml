@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211BB
+test_cases:
+- expected_values:
+    LEON_OIL_CRIT: 3.8892
+  response: 7E8056211BB25FB
+- expected_values:
+    LEON_OIL_CRIT: 3.8964
+  response: 7E8056211BB260D
+- expected_values:
+    LEON_OIL_CRIT: 3.8972
+  response: 7E8056211BB260F
+- expected_values:
+    LEON_OIL_CRIT: 3.8976
+  response: 7E8056211BB2610
+- expected_values:
+    LEON_OIL_CRIT: 3.898
+  response: 7E8056211BB2611
+- expected_values:
+    LEON_OIL_CRIT: 3.9
+  response: 7E8056211BB2616
+- expected_values:
+    LEON_OIL_CRIT: 3.9052
+  response: 7E8056211BB2623
+- expected_values:
+    LEON_OIL_CRIT: 3.9372
+  response: 7E8056211BB2673

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221717
+test_cases:
+- expected_values:
+    LEON_EARLY_IGN_CNT_TOT_4: 29
+  response: 7E805621717001D

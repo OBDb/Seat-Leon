@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221160|t=96
+test_cases:
+- expected_values:
+    LEON_ODO_HD: 93231.316
+  response: 7E807621160058E98D4
+- expected_values:
+    LEON_ODO_HD: 93231.407
+  response: 7E807621160058E992F
+- expected_values:
+    LEON_ODO_HD: 93231.564
+  response: 7E807621160058E99CC
+- expected_values:
+    LEON_ODO_HD: 93231.7
+  response: 7E807621160058E9A54
+- expected_values:
+    LEON_ODO_HD: 93231.82
+  response: 7E807621160058E9ACC
+- expected_values:
+    LEON_ODO_HD: 93232
+  response: 7E807621160058E9B80
+- expected_values:
+    LEON_ODO_HD: 93232.232
+  response: 7E807621160058E9C68
+- expected_values:
+    LEON_ODO_HD: 93232.459
+  response: 7E807621160058E9D4B
+- expected_values:
+    LEON_ODO_HD: 93232.731
+  response: 7E807621160058E9E5B

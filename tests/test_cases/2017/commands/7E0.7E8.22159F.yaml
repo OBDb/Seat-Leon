@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22159F
+test_cases:
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 15.179
+  response: 7E80562159F7696
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 15.9755
+  response: 7E80562159F7CCF
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 17.1375
+  response: 7E80562159F85E3
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 17.2885
+  response: 7E80562159F8711
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 18.631
+  response: 7E80562159F918E
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 20.2525
+  response: 7E80562159F9E39
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 20.867
+  response: 7E80562159FA306
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 22.221
+  response: 7E80562159FAD9A
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 22.3665
+  response: 7E80562159FAEBD
+- expected_values:
+    LEON_HIGH_FUEL_P_ACT: 22.7445
+  response: 7E80562159FB1B1

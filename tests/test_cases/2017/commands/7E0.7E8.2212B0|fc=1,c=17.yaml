@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2212B0|fc=1,c=17
+test_cases:
+- expected_values:
+    LEON_ACCELERATION_29BIT: 0.032
+  response: 7E8056212B00020
+- expected_values:
+    LEON_ACCELERATION_29BIT: 0.199
+  response: 7E8056212B000C7
+- expected_values:
+    LEON_ACCELERATION_29BIT: 0.285
+  response: 7E8056212B0011D
+- expected_values:
+    LEON_ACCELERATION_29BIT: 0.643
+  response: 7E8056212B00283
+- expected_values:
+    LEON_ACCELERATION_29BIT: 0.695
+  response: 7E8056212B002B7
+- expected_values:
+    LEON_ACCELERATION_29BIT: 1.694
+  response: 7E8056212B0069E
+- expected_values:
+    LEON_ACCELERATION_29BIT: -0.323
+  response: 7E8056212B0FEBD
+- expected_values:
+    LEON_ACCELERATION_29BIT: -0.229
+  response: 7E8056212B0FF1B
+- expected_values:
+    LEON_ACCELERATION_29BIT: -0.084
+  response: 7E8056212B0FFAC

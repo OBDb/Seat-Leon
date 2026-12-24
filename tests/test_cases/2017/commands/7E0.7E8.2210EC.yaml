@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2210EC
+test_cases:
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: 0.14062
+  response: 7E8056210EC0009
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: 2.57812
+  response: 7E8056210EC00A5
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: 4.8125
+  response: 7E8056210EC0134
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: 5.125
+  response: 7E8056210EC0148
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: 5.67188
+  response: 7E8056210EC016B
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: -8.23438
+  response: 7E8056210ECFDF1
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: -4
+  response: 7E8056210ECFF00
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: -1.21875
+  response: 7E8056210ECFFB2
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: -0.70312
+  response: 7E8056210ECFFD3
+- expected_values:
+    LEON_VLV_TIM_DIFF_ACT_SET: -0.5625
+  response: 7E8056210ECFFDC

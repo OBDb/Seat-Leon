@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22128A
+test_cases:
+- expected_values:
+    LEON_FUEL_T: 21.75
+  response: 7E80462128A5D
+- expected_values:
+    LEON_FUEL_T: 22.5
+  response: 7E80462128A5E

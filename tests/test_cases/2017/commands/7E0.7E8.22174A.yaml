@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: 0.2417
+  response: 7E80562174A000B
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: 0.41749
+  response: 7E80562174A0013
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: 0.85695
+  response: 7E80562174A0027
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.5713
+  response: 7E80562174AFFE6
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.50538
+  response: 7E80562174AFFE9
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.37354
+  response: 7E80562174AFFEF
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.26368
+  response: 7E80562174AFFF4
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.13184
+  response: 7E80562174AFFFA
+- expected_values:
+    LEON_EXH_CAM_ADPT_BIAS: -0.06592
+  response: 7E80562174AFFFD

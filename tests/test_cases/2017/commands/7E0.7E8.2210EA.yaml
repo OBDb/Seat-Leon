@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 39.2
+  response: 7E8056210EA0188
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 43.6
+  response: 7E8056210EA01B4
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 45.2
+  response: 7E8056210EA01C4
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 45.5
+  response: 7E8056210EA01C7
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 47.7
+  response: 7E8056210EA01DD
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 52.8
+  response: 7E8056210EA0210
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 55.2
+  response: 7E8056210EA0228
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 55.3
+  response: 7E8056210EA0229
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 56.4
+  response: 7E8056210EA0234
+- expected_values:
+    LEON_OPEN_CAM_SHFT_ANG: 81.2
+  response: 7E8056210EA032C

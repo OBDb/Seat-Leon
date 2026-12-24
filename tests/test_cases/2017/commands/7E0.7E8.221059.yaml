@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221059
+test_cases:
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 0
+  response: '7E8056210590000'
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 6.3
+  response: 7E805621059003F
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 27.3
+  response: '7E8056210590111'
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 33
+  response: 7E805621059014A
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 36.5
+  response: 7E805621059016D
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 37.1
+  response: '7E8056210590173'
+- expected_values:
+    LEON_ACCEL_PEDAL_TQ_LIM: 38.6
+  response: '7E8056210590182'

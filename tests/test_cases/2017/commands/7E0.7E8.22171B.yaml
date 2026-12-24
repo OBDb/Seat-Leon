@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22171B
+test_cases:
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00673
+  response: 7E80562171B2038
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00685
+  response: 7E80562171B2039
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00697
+  response: 7E80562171B203A
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00721
+  response: 7E80562171B203C
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00734
+  response: 7E80562171B203D
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00758
+  response: 7E80562171B203F
+- expected_values:
+    LEON_BASIC_CORR_FACTOR_3: 1.00795
+  response: 7E80562171B2042

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216ED
+test_cases:
+- expected_values:
+    LEON_CHG_P_REGULATOR_HI: 522.6
+  response: 7E8056216ED0A35
+- expected_values:
+    LEON_CHG_P_REGULATOR_HI: 535.6
+  response: 7E8056216ED0A76
+- expected_values:
+    LEON_CHG_P_REGULATOR_HI: 545.4
+  response: 7E8056216ED0AA7

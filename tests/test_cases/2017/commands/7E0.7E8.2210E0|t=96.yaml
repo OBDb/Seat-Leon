@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210E0|t=96
+test_cases:
+- expected_values:
+    LEON_ODO_7E0: 93333
+  response: 7E8076210E000016C95
+- expected_values:
+    LEON_ODO_7E0: 93334
+  response: 7E8076210E000016C96
+- expected_values:
+    LEON_ODO_7E0: 93335
+  response: 7E8076210E000016C97

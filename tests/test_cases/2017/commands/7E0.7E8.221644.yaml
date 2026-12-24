@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221644
+test_cases:
+- expected_values:
+    LEON_LATERAL_ACCEL: 0
+  response: '7E8056216440000'
+- expected_values:
+    LEON_LATERAL_ACCEL: 0.01
+  response: '7E8056216440001'
+- expected_values:
+    LEON_LATERAL_ACCEL: 0.02
+  response: '7E8056216440002'
+- expected_values:
+    LEON_LATERAL_ACCEL: 0.07
+  response: '7E8056216440007'
+- expected_values:
+    LEON_LATERAL_ACCEL: 0.12
+  response: 7E805621644000C
+- expected_values:
+    LEON_LATERAL_ACCEL: 0.21
+  response: '7E8056216440015'
+- expected_values:
+    LEON_LATERAL_ACCEL: -0.1
+  response: 7E805621644FFF6
+- expected_values:
+    LEON_LATERAL_ACCEL: -0.03
+  response: 7E805621644FFFD
