@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2141.5
+  response: 7E8056211F110BB
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2143
+  response: 7E8056211F110BE
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2285
+  response: 7E8056211F111DA
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2584.5
+  response: 7E8056211F11431
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2683.5
+  response: 7E8056211F114F7
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 2942.5
+  response: 7E8056211F116FD
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 3655
+  response: 7E8056211F11C8E
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 3841
+  response: 7E8056211F11E02
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 3944
+  response: 7E8056211F11ED0
+- expected_values:
+    LEON_PQ35_TRANS_IN_SPD: 7454
+  response: 7E8056211F13A3C

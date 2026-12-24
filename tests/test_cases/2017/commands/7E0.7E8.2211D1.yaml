@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211D1
+test_cases:
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6455
+  response: 7E8056211D11937
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6464
+  response: 7E8056211D11940
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6570
+  response: 7E8056211D119AA
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6580
+  response: 7E8056211D119B4
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6776
+  response: 7E8056211D11A78
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 6899
+  response: 7E8056211D11AF3
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 8319
+  response: 7E8056211D1207F
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 9439
+  response: 7E8056211D124DF
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 10384
+  response: 7E8056211D12890
+- expected_values:
+    LEON_BRAKE_BOOSTER_RAW_P: 10998
+  response: 7E8056211D12AF6

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211BD
+test_cases:
+- expected_values:
+    LEON_EOT_ECM: 20.1
+  response: 7E8056211BD0B74
+- expected_values:
+    LEON_EOT_ECM: 20.5
+  response: 7E8056211BD0B78
+- expected_values:
+    LEON_EOT_ECM: 21.5
+  response: 7E8056211BD0B82
+- expected_values:
+    LEON_EOT_ECM: 31.6
+  response: 7E8056211BD0BE7
+- expected_values:
+    LEON_EOT_ECM: 33.1
+  response: 7E8056211BD0BF6
+- expected_values:
+    LEON_EOT_ECM: 37.7
+  response: 7E8056211BD0C24
+- expected_values:
+    LEON_EOT_ECM: 40.6
+  response: 7E8056211BD0C41
+- expected_values:
+    LEON_EOT_ECM: 43.5
+  response: 7E8056211BD0C5E
+- expected_values:
+    LEON_EOT_ECM: 44.6
+  response: 7E8056211BD0C69

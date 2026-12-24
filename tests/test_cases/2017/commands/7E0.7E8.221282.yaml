@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221282
+test_cases:
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 313.19
+  response: 7E805621282630C
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 319.29
+  response: 7E805621282643D
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 331.31
+  response: '7E8056212826696'
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 352.55
+  response: 7E8056212826ABC
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 360.51
+  response: 7E8056212826C4A
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 369.57
+  response: 7E8056212826E0F
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 369.99
+  response: 7E8056212826E24
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 374.27
+  response: 7E8056212826EFA
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 390.09
+  response: '7E8056212827211'
+- expected_values:
+    LEON_EXHAUST_GAS_T_BEFORE_CATALYST: 391.05
+  response: '7E8056212827241'

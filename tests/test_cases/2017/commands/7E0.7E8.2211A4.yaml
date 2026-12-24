@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 47.76444
+  response: 7E8056211A47A47
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 48.04673
+  response: 7E8056211A47B00
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 48.76389
+  response: 7E8056211A47CD6
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 49.03092
+  response: 7E8056211A47D85
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 52.80593
+  response: 7E8056211A4872F
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 53.17825
+  response: 7E8056211A48823
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 53.6177
+  response: 7E8056211A48943
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 53.75808
+  response: 7E8056211A4899F
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 54.08767
+  response: 7E8056211A48A77
+- expected_values:
+    LEON_FUEL_PMP_CMD_DUTY: 54.24025
+  response: 7E8056211A48ADB

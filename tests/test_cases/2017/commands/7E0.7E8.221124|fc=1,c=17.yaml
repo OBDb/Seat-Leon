@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221124|fc=1,c=17
+test_cases:
+- expected_values:
+    LEON_CAMSHAFT_VSS: 564.25
+  response: 7E80562112408D1
+- expected_values:
+    LEON_CAMSHAFT_VSS: 572
+  response: 7E80562112408F0
+- expected_values:
+    LEON_CAMSHAFT_VSS: 637.75
+  response: 7E80562112409F7
+- expected_values:
+    LEON_CAMSHAFT_VSS: 699.5
+  response: 7E8056211240AEE
+- expected_values:
+    LEON_CAMSHAFT_VSS: 716.25
+  response: 7E8056211240B31
+- expected_values:
+    LEON_CAMSHAFT_VSS: 809.5
+  response: 7E8056211240CA6
+- expected_values:
+    LEON_CAMSHAFT_VSS: 831.5
+  response: 7E8056211240CFE
+- expected_values:
+    LEON_CAMSHAFT_VSS: 946.5
+  response: 7E8056211240ECA
+- expected_values:
+    LEON_CAMSHAFT_VSS: 1012.5
+  response: 7E8056211240FD2

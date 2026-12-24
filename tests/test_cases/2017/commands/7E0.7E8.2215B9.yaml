@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215B9
+test_cases:
+- expected_values:
+    LEON_OIL_LEVEL_AVG: 13.688
+  response: 7E8056215B90D5E
+- expected_values:
+    LEON_OIL_LEVEL_AVG: 13.692
+  response: 7E8056215B90D5F
+- expected_values:
+    LEON_OIL_LEVEL_AVG: 13.696
+  response: 7E8056215B90D60

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2216C5
+test_cases:
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 20.61719
+  response: 7E8056216C50A4F
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 28.96875
+  response: 7E8056216C50E7C
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 29.49219
+  response: 7E8056216C50EBF
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 33.63281
+  response: 7E8056216C510D1
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 45.98438
+  response: 7E8056216C516FE
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 50.35938
+  response: 7E8056216C5192E
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 56.32812
+  response: 7E8056216C51C2A
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 79.36719
+  response: 7E8056216C527AF
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 81.34375
+  response: 7E8056216C528AC
+- expected_values:
+    LEON_THROTTLE_REGULATOR: 81.46875
+  response: 7E8056216C528BC

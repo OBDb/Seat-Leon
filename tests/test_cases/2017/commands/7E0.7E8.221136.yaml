@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99914
+  response: 7E8056211363FF2
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99951
+  response: 7E8056211363FF8
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99957
+  response: 7E8056211363FF9
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99963
+  response: 7E8056211363FFA
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99987
+  response: 7E8056211363FFE
+- expected_values:
+    LEON_HEIGHT_CORR: 0.99999
+  response: '7E8056211364000'
+- expected_values:
+    LEON_HEIGHT_CORR: 1.00042
+  response: '7E8056211364007'
+- expected_values:
+    LEON_HEIGHT_CORR: 1.00054
+  response: '7E8056211364009'

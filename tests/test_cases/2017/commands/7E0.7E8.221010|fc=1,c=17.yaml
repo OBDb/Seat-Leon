@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221010|fc=1,c=17
+test_cases:
+- expected_values:
+    LEON_ENGINE_TORQUE: 7.3
+  response: '7E8056210100049'
+- expected_values:
+    LEON_ENGINE_TORQUE: 11.6
+  response: '7E8056210100074'
+- expected_values:
+    LEON_ENGINE_TORQUE: 15.1
+  response: '7E8056210100097'
+- expected_values:
+    LEON_ENGINE_TORQUE: 26.2
+  response: '7E8056210100106'
+- expected_values:
+    LEON_ENGINE_TORQUE: 35.2
+  response: '7E8056210100160'
+- expected_values:
+    LEON_ENGINE_TORQUE: 41.7
+  response: 7E80562101001A1
+- expected_values:
+    LEON_ENGINE_TORQUE: 49.3
+  response: 7E80562101001ED
+- expected_values:
+    LEON_ENGINE_TORQUE: 90.7
+  response: 7E805621010038B
+- expected_values:
+    LEON_ENGINE_TORQUE: 171.4
+  response: 7E80562101006B2

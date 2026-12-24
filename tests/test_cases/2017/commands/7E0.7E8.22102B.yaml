@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22102B
+test_cases:
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 363.6
+  response: 7E80562102B071A
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 364.8
+  response: 7E80562102B0720
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 421
+  response: 7E80562102B0839
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 488.2
+  response: 7E80562102B0989
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 652
+  response: 7E80562102B0CBC
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 656.8
+  response: 7E80562102B0CD4
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 670.2
+  response: 7E80562102B0D17
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 678.8
+  response: 7E80562102B0D42
+- expected_values:
+    LEON_ACCEL_PEDAL_SENS_2_V: 691
+  response: 7E80562102B0D7F

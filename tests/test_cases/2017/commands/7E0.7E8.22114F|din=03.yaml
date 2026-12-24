@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114F|din=03
+test_cases:
+- expected_values:
+    LEON_MIS_1: 11307
+  response: 7E80562114F2C2B
+- expected_values:
+    LEON_MIS_1: 11308
+  response: 7E80562114F2C2C

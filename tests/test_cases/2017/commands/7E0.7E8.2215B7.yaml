@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 67.76
+  response: 7E8056215B70B74
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 69.38
+  response: 7E8056215B70B7D
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 70.82
+  response: 7E8056215B70B85
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 87.2
+  response: 7E8056215B70BE0
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 90.44
+  response: 7E8056215B70BF2
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 91.88
+  response: 7E8056215B70BFA
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 98.72
+  response: 7E8056215B70C20
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 104.66
+  response: 7E8056215B70C41
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 112.04
+  response: 7E8056215B70C6A
+- expected_values:
+    LEON_ENG_OIL_SUMP_T: 117.8
+  response: 7E8056215B70C8A

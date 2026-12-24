@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221219
+test_cases:
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 98.44143
+  response: '7E8056212191068'
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E80562121911DF
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E805621219127B
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191351'
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191369'
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191457'
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E8056212191A8F
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E8056212191B0A
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E8056212191C48
+- expected_values:
+    LEON_BOOST_REGULATION_CMD: 100
+  response: 7E8056212191CC9

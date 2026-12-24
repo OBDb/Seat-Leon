@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22127D
+test_cases:
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 12.49999
+  response: 7E80562127D1000
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 59.72895
+  response: 7E80562127D4C74
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 64.31879
+  response: 7E80562127D5254
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 66.47027
+  response: 7E80562127D5515
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 68.5119
+  response: 7E80562127D57B2
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 78.12798
+  response: 7E80562127D6401
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 79.94377
+  response: 7E80562127D6654
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 82.74223
+  response: 7E80562127D69E9
+- expected_values:
+    LEON_VARIABLE_VLV_TIM_INT_1_ON: 85.35453
+  response: 7E80562127D6D41
